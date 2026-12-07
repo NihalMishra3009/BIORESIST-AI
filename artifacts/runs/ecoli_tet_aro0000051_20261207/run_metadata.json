@@ -1,0 +1,197 @@
+{
+  "run_id": "ecoli_tet_aro0000051_20261207",
+  "generated_at_utc": "2026-12-07T18:42:56.870475+00:00",
+  "data_status": "Experimental results",
+  "code_commit": "uncommitted_initial_workspace",
+  "random_seed": 42,
+  "python_version": "3.11.9",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "package_versions": {
+    "pandas": "3.0.6",
+    "numpy": "2.4.6",
+    "pyarrow": "26.0.1",
+    "scikit-learn": "1.9.0",
+    "scipy": "1.17.1",
+    "fastapi": "0.165.2",
+    "pydantic": "2.14.4",
+    "pyyaml": "6.0.4"
+  },
+  "dataset_provenance": {
+    "primary_source": "EMBL-EBI Antimicrobial Resistance (AMR) Portal",
+    "release": "2026-07",
+    "retrieved_at_utc": "2026-12-07T18:13:36.684210+00:00",
+    "raw_file_hashes": {
+      "manifest.yaml": {
+        "sha256": "6a58aca533ae07492c5dc80b391f3ff751f15cf96696d9b9e579012d3420e73e",
+        "md5": "4339c8934c200fd5db1eb7e4e5d91c9e"
+      },
+      "md5sums": {
+        "sha256": "4716e966e719b2d2c06b99903b66ca059f03ed0b2704dde612902084713231cc",
+        "md5": "fdb74b2a36629d55d9edf86ca4d6ff88"
+      },
+      "phenotype_genotype_merged.parquet": {
+        "sha256": "af07f8f55076d0f3415864f04b69846e354fb84a01a552ecde049af1ebb37abe",
+        "md5": "1c445ca217a9b8f7369e9a57131f24e7"
+      },
+      "phenotype.parquet": {
+        "sha256": "ee029e95d11985925ea31efecc18b0c1b7d02c06f01b177d8bf345454cd75d62",
+        "md5": "d2ccca428bf39462f9ba6aefb33ffdf9"
+      },
+      "genotype.parquet": {
+        "sha256": "6d904bcc2915057cacd5fa87aa5fea6ab58019019d31e667f50472c8c41e9f01",
+        "md5": "957b14ed00eaf20b5c48700a601eb283"
+      }
+    },
+    "lineage_source": {
+      "source_name": "NCBI Pathogen Detection (Escherichia coli / Shigella)",
+      "pdg_release": "PDG000000004.6503",
+      "retrieved_at_utc": "2026-12-07T18:22:23.333853+00:00",
+      "sha256": "b91c17ae0a87a7b8709a87ca443ff43f22336bc5e1ddf9d350f2cb4568d570a6"
+    },
+    "assembly_qc_source": {
+      "source_name": "NCBI Datasets API v2 (genome/dataset_report)",
+      "retrieved_at_utc": "2026-12-07T18:31:29.374031+00:00",
+      "sha256": "81e7ea2b625ca79b3b1d4d0d694a773e402ebfc9c8fe605dd55b76f4a88c2e80"
+    },
+    "annotation_tool_versions_observed": [
+      "1.5.0",
+      "1.6.0"
+    ]
+  },
+  "cohort_specification": {
+    "project": "BioResist-AI",
+    "phase": "Phase 1 approved candidate cohort specification",
+    "created_at_utc": "2026-12-07T18:29:34.417360+00:00",
+    "data_source": {
+      "primary": "EMBL-EBI AMR Portal",
+      "release": "2026-07",
+      "manifest_path": "data/raw/source_manifest.json",
+      "lineage_cross_check": "NCBI Pathogen Detection PDG000000004.6503",
+      "lineage_manifest_path": "data/external/ncbi_pathogen_detection/source_manifest.json"
+    },
+    "organism": {
+      "species": "Escherichia coli",
+      "exact_match_only": true
+    },
+    "join_strategy": {
+      "observation_unit": [
+        "BioSample_ID",
+        "assembly_ID",
+        "antibiotic_ontology"
+      ],
+      "primary_join": "Join phenotype.parquet and genotype.parquet on (BioSample_ID, assembly_ID); do NOT use phenotype_genotype_merged.parquet alone because it drops isolates lacking matching-subclass AMR genes."
+    },
+    "selected_antibiotic": {
+      "antibiotic_ontology": "ARO_0000051",
+      "antibiotic_name": "tetracycline",
+      "rationale": "Selected `tetracycline` (`ARO_0000051`) \u2014 GREEN tier: 10161 matched units (99.40% genotype coverage), 9813 CLSI R/S units (3712 R, 6101 S, 66 I), 4107 SNP-clustered R/S units across 2065 independent NCBI PDS clusters (948 minority-class clusters), CLSI/EUCAST concordance=1.0, MIC coverage=97.30%.",
+      "feasibility_tier": "GREEN"
+    },
+    "label_policy": {
+      "primary_target": "Binary Resistant (R) vs Susceptible (S) using Updated_phenotype_CLSI (with sensitivity check against Updated_phenotype_EUCAST and original resistance_phenotype)",
+      "intermediate_handling": "Exclude Intermediate (I), SDD, and non-susceptible from primary binary training; retain and report exact counts",
+      "secondary_sir_decision": "OPEN \u2014 evaluate after Phase 2 QC/harmonization audit"
+    },
+    "lineage_policy": {
+      "grouping_source": "NCBI Pathogen Detection SNP cluster (PDS_acc)",
+      "unclustered_isolates_rule": "Do not treat isolates lacking a PDS_acc cluster as independent unless lineage membership is verified; keep primary lineage-aware split on PDS-clustered isolates and evaluate unclustered isolates separately if included."
+    }
+  },
+  "baseline_specification": {
+    "generated_at_utc": "2026-12-07T18:33:16.449371+00:00",
+    "antibiotic_name": "tetracycline",
+    "antibiotic_ontology": "ARO_0000051",
+    "primary_rule_name": "rule_pred_functional",
+    "primary_rule_definition": "Predict Resistant (1) if >= 1 AMRFinderPlus class=='TETRACYCLINE' marker is detected with reference_sequence_coverage >= 80.0 and amrfinderplus_method not in {'INTERNAL_STOP', 'PARTIALP', 'PARTIAL_CONTIG_ENDP'}; otherwise Susceptible (0).",
+    "sensitivity_rule_name": "rule_pred_any_hit",
+    "sensitivity_rule_definition": "Predict Resistant (1) if >= 1 AMRFinderPlus class=='TETRACYCLINE' hit is present regardless of truncation or stop codon.",
+    "scientific_caveat": "The ML models and this rule-based baseline both consume AMRFinderPlus genotype annotations from EMBL-EBI AMR Portal genotype.parquet. Therefore, this comparator measures whether ML adds predictive value over prespecified marker rules, NOT independent biological validation.",
+    "cohort_rule_counts": {
+      "rule_pred_functional_pos": 3796,
+      "rule_pred_any_hit_pos": 3811
+    }
+  },
+  "model_configuration": {
+    "hyperparameters": {
+      "logistic_regression": {
+        "C": 0.05,
+        "penalty": "l2"
+      },
+      "random_forest": {
+        "n_estimators": 400,
+        "max_depth": 8,
+        "min_samples_leaf": 1
+      }
+    },
+    "cv_strategy": "5-fold StratifiedGroupKFold inside Train only",
+    "calibration": {
+      "logistic_regression": {
+        "selected_method": "platt_sigmoid",
+        "val_cv": {
+          "uncalibrated": {
+            "val_oof_brier": 0.01831,
+            "val_oof_ece": 0.01099
+          },
+          "platt_sigmoid": {
+            "val_oof_brier": 0.01812,
+            "val_oof_ece": 0.00323
+          },
+          "isotonic": {
+            "val_oof_brier": 0.01912,
+            "val_oof_ece": 0.01096
+          }
+        }
+      },
+      "random_forest": {
+        "selected_method": "isotonic",
+        "val_cv": {
+          "uncalibrated": {
+            "val_oof_brier": 0.01877,
+            "val_oof_ece": 0.01781
+          },
+          "platt_sigmoid": {
+            "val_oof_brier": 0.01806,
+            "val_oof_ece": 0.00653
+          },
+          "isotonic": {
+            "val_oof_brier": 0.01794,
+            "val_oof_ece": 0.00485
+          }
+        }
+      }
+    },
+    "frozen_thresholds": {
+      "logistic_regression": {
+        "decision_threshold": 0.44,
+        "val_mcc_at_threshold": 0.9637,
+        "uncertainty_low": 0.34,
+        "uncertainty_high": 0.54
+      },
+      "random_forest": {
+        "decision_threshold": 0.5,
+        "val_mcc_at_threshold": 0.9662,
+        "uncertainty_low": 0.4,
+        "uncertainty_high": 0.6
+      },
+      "ood": {
+        "ood_l1_distance_threshold": 8,
+        "val_l1_p50": 0.0,
+        "val_l1_p95": 4.699999999999932,
+        "val_l1_p99": 8.0,
+        "rare_tet_marker_min_train_count": 3
+      }
+    },
+    "shap_verification": {
+      "lr_base_value": -0.369779,
+      "lr_max_additivity_error": 6.661338147750939e-16,
+      "rf_base_value": 0.422088,
+      "rf_max_additivity_error": 2.55351295663786e-15
+    }
+  },
+  "artifact_hashes": {
+    "predictions.parquet": "f58cdcf3fbd800f0983b6eb45300d9e110992fcc07b70bcde73e3ec8399d0ee8",
+    "shap_values.parquet": "2e5d98d3363c255b382c00fcbd998a0b5fbeb47e40959548d6c05be58d2164ad",
+    "metrics.json": "4f3974a879e5e23056b14e04a144a2e500e15fbbe57566876355fd4eecba9120",
+    "calibration.json": "344cf6e84eb91338166bed16e03b0935ac20e1be4d2c15743c0784531ccd5bfe"
+  }
+}

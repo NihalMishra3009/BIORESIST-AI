@@ -1,0 +1,51 @@
+# Environment secrets (keep .env.example templates tracked)
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Private keys / secrets
+*.pem
+*.key
+
+# Large raw / external datasets (reproducible via scripts/* + source_manifest.json)
+data/raw/*.parquet
+data/raw/*.duckdb
+data/raw/*.csv.gz
+data/external/**/*.tsv
+data/external/**/*.parquet
+
+# Offline intermediate tables (keep runtime tetracycline_feature_matrix.parquet available)
+data/processed/*.parquet
+!data/processed/tetracycline_feature_matrix.parquet
+
+# Node / Frontend build artifacts
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# Logs, IDE, temporary notebooks & OS files
+logs/
+*.log
+.ipynb_checkpoints/
+*.tmp
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

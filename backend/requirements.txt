@@ -1,0 +1,15 @@
+# BioResist-AI Runtime Backend Dependencies (FastAPI + Read-Only Parquet/JSON Artifact Serving)
+# Kept in sync with root requirements.txt without unused/Windows-blocked packages (e.g. duckdb).
+anyio==4.16.0
+fastapi==0.165.2
+h11==0.16.0
+numpy==2.4.6
+pandas==3.0.6
+pyarrow==26.0.1
+pydantic==2.14.4
+pydantic_core==2.50.5
+python-dateutil==4.0.0
+starlette==1.10.0
+typing_extensions==4.16.0
+tzdata==2026.6
+uvicorn==0.56.0

@@ -1,0 +1,1349 @@
+{
+  "generated_at_utc": "2026-12-07T18:33:16.438378+00:00",
+  "num_rows": 10092,
+  "num_features": 138,
+  "num_amr_element_features": 131,
+  "num_tet_meta_features": 7,
+  "amr_features": [
+    {
+      "feature_name": "amr__acrF",
+      "amr_element_symbol": "acrF",
+      "gene_symbol": "acrF",
+      "element_subtype": "AMR",
+      "class": "EFFLUX",
+      "subclass": "EFFLUX",
+      "cohort_isolate_count": 9937,
+      "cohort_prevalence": 0.9846
+    },
+    {
+      "feature_name": "amr__blaEC",
+      "amr_element_symbol": "blaEC",
+      "gene_symbol": "ampC_1",
+      "element_subtype": "AMR",
+      "class": "BETA-LACTAM",
+      "subclass": "BETA-LACTAM",
+      "cohort_isolate_count": 9373,
+      "cohort_prevalence": 0.9288
+    },
+    {
+      "feature_name": "amr__mdtM",
+      "amr_element_symbol": "mdtM",
+      "gene_symbol": "mdtM",
+      "element_subtype": "AMR",
+      "class": "EFFLUX",
+      "subclass": "EFFLUX",
+      "cohort_isolate_count": 7390,
+      "cohort_prevalence": 0.7323
+    },
+    {
+      "feature_name": "amr__sul2",
+      "amr_element_symbol": "sul2",
+      "gene_symbol": "folP_2",
+      "element_subtype": "AMR",
+      "class": "SULFONAMIDE",
+      "subclass": "SULFONAMIDE",
+      "cohort_isolate_count": 2421,
+      "cohort_prevalence": 0.2399
+    },
+    {
+      "feature_name": "amr__tet(A)",
+      "amr_element_symbol": "tet(A)",
+      "gene_symbol": "tetA_1",
+      "element_subtype": "AMR",
+      "class": "TETRACYCLINE",
+      "subclass": "TETRACYCLINE",
+      "cohort_isolate_count": 2261,
+      "cohort_prevalence": 0.224
+    },
+    {
+      "feature_name": "amr__blaTEM-1",
+      "amr_element_symbol": "blaTEM-1",
+      "gene_symbol": "bla_3",
+      "element_subtype": "AMR",
+      "class": "BETA-LACTAM",
+      "subclass": "BETA-LACTAM",
+      "cohort_isolate_count": 2255,
+      "cohort_prevalence": 0.2234
+    },
+    {
+      "feature_name": "amr__aph(3'')-Ib",
+      "amr_element_symbol": "aph(3'')-Ib",
+      "gene_symbol": "neo_1",
+      "element_subtype": "AMR",
+      "class": "AMINOGLYCOSIDE",
+      "subclass": "STREPTOMYCIN",
+      "cohort_isolate_count": 2238,
+      "cohort_prevalence": 0.2218
+    },
+    {
+      "feature_name": "amr__aph(6)-Id",
+      "amr_element_symbol": "aph(6)-Id",
+      "gene_symbol": NaN,
+      "element_subtype": "AMR",
+      "class": "AMINOGLYCOSIDE",
+      "subclass": "STREPTOMYCIN",
+      "cohort_isolate_count": 2220,
+      "cohort_prevalence": 0.22
+    },
+    {
+      "feature_name": "amr__sul1",
+      "amr_element_symbol": "sul1",
+      "gene_symbol": "folP_2",
+      "element_subtype": "AMR",
+      "class": "SULFONAMIDE",
+      "subclass": "SULFONAMIDE",
+      "cohort_isolate_count": 1761,
+      "cohort_prevalence": 0.1745
+    },
+    {
+      "feature_name": "amr__uhpT_E350Q",
+      "amr_element_symbol": "uhpT_E350Q",
+      "gene_symbol": "uhpT",
+      "element_subtype": "POINT",
+      "class": "FOSFOMYCIN",
+      "subclass": "FOSFOMYCIN",
+      "cohort_isolate_count": 1738,
+      "cohort_prevalence": 0.1722
+    },
+    {
+      "feature_name": "amr__tet(B)",
+      "amr_element_symbol": "tet(B)",
+      "gene_symbol": "tetA_1",
+      "element_subtype": "AMR",
+      "class": "TETRACYCLINE",
+      "subclass": "TETRACYCLINE",
+      "cohort_isolate_count": 1644,
+      "cohort_prevalence": 0.1629
+    },
+    {
+      "feature_name": "amr__cyaA_S352T",
+      "amr_element_symbol": "cyaA_S352T",
+      "gene_symbol": "cyaA",
+      "element_subtype": "POINT",
+      "class": "FOSMIDOMYCIN",
+      "subclass": "FOSMIDOMYCIN",
+      "cohort_isolate_count": 1619,
+      "cohort_prevalence": 0.1604
+    },
+    {
+      "feature_name": "amr__gyrA_S83L",
+      "amr_element_symbol": "gyrA_S83L",
+      "gene_symbol": "gyrA",
+      "element_subtype": "POINT",
+      "class": "QUINOLONE",
+      "subclass": "QUINOLONE",
+      "cohort_isolate_count": 1580,
+      "cohort_prevalence": 0.1566
+    },
+    {
+      "feature_name": "amr__parC_S80I",
+      "amr_element_symbol": "parC_S80I",
+      "gene_symbol": "parC",
+      "element_subtype": "POINT",
+      "class": "QUINOLONE",
+      "subclass": "QUINOLONE",
+      "cohort_isolate_count": 1082,
+      "cohort_prevalence": 0.1072
+    },
+    {
+      "feature_name": "amr__marR_S3N",
+      "amr_element_symbol": "marR_S3N",
+      "gene_symbol": "marR",
+      "element_subtype": "POINT",
+      "class": "MULTIDRUG",
+      "subclass": "AMPICILLIN/CHLORAMPHENICOL/QUINOLONE/RIFAMPIN/TETRACYCLINE",
+      "cohort_isolate_count": 1037,
+      "cohort_prevalence": 0.1028
+    },
+    {
+      "feature_name": "amr__mph(A)",
+      "amr_element_symbol": "mph(A)",
+      "gene_symbol": NaN,
+      "element_subtype": "AMR",
+      "class": "MACROLIDE",
+      "subclass": "AZITHROMYCIN/ERYTHROMYCIN/SPIRAMYCIN/TELITHROMYCIN",
+      "cohort_isolate_count": 798,
+      "cohort_prevalence": 0.0791
+    },
+    {
+      "feature_name": "amr__blaEC-5",
+      "amr_element_symbol": "blaEC-5",
+      "gene_symbol": "ampC_1",
+      "element_subtype": "AMR",
+      "class": "BETA-LACTAM",
+      "subclass": "CEPHALOSPORIN",
+      "cohort_isolate_count": 672,
+      "cohort_prevalence": 0.0666
+    },
+    {
+      "feature_name": "amr__blaCMY-2",
+      "amr_element_symbol": "blaCMY-2",
+      "gene_symbol": "ampC_2",
+      "element_subtype": "AMR",
+      "class": "BETA-LACTAM",
+      "subclass": "CEPHALOSPORIN",
+      "cohort_isolate_count": 668,
+      "cohort_prevalence": 0.0662
+    },
+    {
+      "feature_name": "amr__aph(3')-Ia",
+      "amr_element_symbol": "aph(3')-Ia",
+      "gene_symbol": "neo_1",
+      "element_subtype": "AMR",
+      "class": "AMINOGLYCOSIDE",
+      "subclass": "KANAMYCIN",
+      "cohort_isolate_count": 665,
+      "cohort_prevalence": 0.0659
+    },
+    {
+      "feature_name": "amr__aadA5",
+      "amr_element_symbol": "aadA5",
+      "gene_symbol": "ant1_1",
+      "element_subtype": "AMR",
+      "class": "AMINOGLYCOSIDE",
+      "subclass": "STREPTOMYCIN",
+      "cohort_isolate_count": 664,
+      "cohort_prevalence": 0.0658
+    },
+    {
+      "feature_name": "amr__dfrA17",
+      "amr_element_symbol": "dfrA17",
+      "gene_symbol": "dhfrI_1",
+      "element_subtype": "AMR",
+      "class": "TRIMETHOPRIM",
+      "subclass": "TRIMETHOPRIM",
+      "cohort_isolate_count": 651,
+      "cohort_prevalence": 0.0645
+    },
+    {
+      "feature_name": "amr__aac(3)-VIa",
+      "amr_element_symbol": "aac(3)-VIa",
+      "gene_symbol": "yokD_1",
+      "element_subtype": "AMR",
+      "class": "AMINOGLYCOSIDE",
+      "subclass": "GENTAMICIN",
+      "cohort_isolate_count": 641,
+      "cohort_prevalence": 0.0635
+    },
+    {
+      "feature_name": "amr__ptsI_V25I",
+      "amr_element_symbol": "ptsI_V25I",
+      "gene_symbol": "ptsI",
+      "element_subtype": "POINT",
+      "class": "FOSFOMYCIN",
+      "subclass": "FOSFOMYCIN",
+      "cohort_isolate_count": 630,
+      "cohort_prevalence": 0.0624
+    },
+    {
+      "feature_name": "amr__parE_I529L",
+      "amr_element_symbol": "parE_I529L",
+      "gene_symbol": "parE",
+      "element_subtype": "POINT",
+      "class": "QUINOLONE",
+      "subclass": "QUINOLONE",
+      "cohort_isolate_count": 553,
+      "cohort_prevalence": 0.0548
+    },
+    {
+      "feature_name": "amr__floR",
+      "amr_element_symbol": "floR",
+      "gene_symbol": "ydhC_2",
+      "element_subtype": "AMR",
+      "class": "PHENICOL",
+      "subclass": "CHLORAMPHENICOL/FLORFENICOL",
+      "cohort_isolate_count": 498,
+      "cohort_prevalence": 0.0493
+    },
+    {
+      "feature_name": "amr__blaCTX-M-15",
+      "amr_element_symbol": "blaCTX-M-15",
+      "gene_symbol": "bla_1",
+      "element_subtype": "AMR",
+      "class": "BETA-LACTAM",
+      "subclass": "CEPHALOSPORIN",
+      "cohort_isolate_count": 489,
+      "cohort_prevalence": 0.0485
+    },
+    {
+      "feature_name": "amr__dfrA1",
+      "amr_element_symbol": "dfrA1",
+      "gene_symbol": "dhfrI_1",
+      "element_subtype": "AMR",
+      "class": "TRIMETHOPRIM",
+      "subclass": "TRIMETHOPRIM",
+      "cohort_isolate_count": 458,
+      "cohort_prevalence": 0.0454
+    },
+    {
+      "feature_name": "amr__dfrA51",
+      "amr_element_symbol": "dfrA51",
+      "gene_symbol": "dfrD",
+      "element_subtype": "AMR",
+      "class": "TRIMETHOPRIM",
+      "subclass": "TRIMETHOPRIM",
+      "cohort_isolate_count": 361,
+      "cohort_prevalence": 0.0358
+    },
+    {
+      "feature_name": "amr__dfrA12",
+      "amr_element_symbol": "dfrA12",
+      "gene_symbol": "dfrA",
+      "element_subtype": "AMR",
+      "class": "TRIMETHOPRIM",
+      "subclass": "TRIMETHOPRIM",
+      "cohort_isolate_count": 356,
+      "cohort_prevalence": 0.0353
+    },
+    {
+      "feature_name": "amr__aac(3)-IId",
+      "amr_element_symbol": "aac(3)-IId",
+      "gene_symbol": "yokD_1",
+      "element_subtype": "AMR",
+      "class": "AMINOGLYCOSIDE",
+      "subclass": "GENTAMICIN",
+      "cohort_isolate_count": 336,
+      "cohort_prevalence": 0.0333
+    },
+    {
+      "feature_name": "amr__emrD",
+      "amr_element_symbol": "emrD",
+      "gene_symbol": "emrD",
+      "element_subtype": "AMR",
+      "class": "EFFLUX",
+      "subclass": "EFFLUX",
+      "cohort_isolate_count": 292,
+      "cohort_prevalence": 0.0289
+    },
+    {
+      "feature_name": "amr__sul3",
+      "amr_element_symbol": "sul3",
+      "gene_symbol": "folP_2",
+      "element_subtype": "AMR",
+      "class": "SULFONAMIDE",
+      "subclass": "SULFONAMIDE",
+      "cohort_isolate_count": 292,
+      "cohort_prevalence": 0.0289
+    },
+    {
+      "feature_name": "amr__sat2",
+      "amr_element_symbol": "sat2",
+      "gene_symbol": "wecD_2",
+      "element_subtype": "AMR",
+      "class": "STREPTOTHRICIN",
+      "subclass": "STREPTOTHRICIN",
+      "cohort_isolate_count": 262,
+      "cohort_prevalence": 0.026
+    },
+    {
+      "feature_name": "amr__parE_S458A",
+      "amr_element_symbol": "parE_S458A",
+      "gene_symbol": "parE",
+      "element_subtype": "POINT",
+      "class": "QUINOLONE",
+      "subclass": "QUINOLONE",
+      "cohort_isolate_count": 255,
+      "cohort_prevalence": 0.0253
+    },
+    {
+      "feature_name": "amr__dfrA14",
+      "amr_element_symbol": "dfrA14",
+      "gene_symbol": "dhfrI_1",
+      "element_subtype": "AMR",
+      "class": "TRIMETHOPRIM",
+      "subclass": "TRIMETHOPRIM",
+      "cohort_isolate_count": 251,
+      "cohort_prevalence": 0.0249
+    },
+    {
+      "feature_name": "amr__catA1",
+      "amr_element_symbol": "catA1",
+      "gene_symbol": "cat_1",
+      "element_subtype": "AMR",
+      "class": "PHENICOL",
+      "subclass": "CHLORAMPHENICOL",
+      "cohort_isolate_count": 239,
+      "cohort_prevalence": 0.0237
+    },
+    {
+      "feature_name": "amr__qnrS1",
+      "amr_element_symbol": "qnrS1",
+      "gene_symbol": NaN,
+      "element_subtype": "AMR",
+      "class": "QUINOLONE",
+      "subclass": "QUINOLONE",
+      "cohort_isolate_count": 238,
+      "cohort_prevalence": 0.0236
+    },
+    {
+      "feature_name": "amr__aadA1",
+      "amr_element_symbol": "aadA1",
+      "gene_symbol": "ant1_1",
+      "element_subtype": "AMR",
+      "class": "AMINOGLYCOSIDE",
+      "subclass": "STREPTOMYCIN",
+      "cohort_isolate_count": 227,
+      "cohort_prevalence": 0.0225
+    },
+    {
+      "feature_name": "amr__cmlA1",
+      "amr_element_symbol": "cmlA1",
+      "gene_symbol": "cmlA1_1",
+      "element_subtype": "AMR",
+      "class": "PHENICOL",
+      "subclass": "CHLORAMPHENICOL",
+      "cohort_isolate_count": 224,
+      "cohort_prevalence": 0.0222
+    },
+    {
+      "feature_name": "amr__parE_L416F",
+      "amr_element_symbol": "parE_L416F",
+      "gene_symbol": "parE",
+      "element_subtype": "POINT",
+      "class": "QUINOLONE",
+      "subclass": "QUINOLONE",
+      "cohort_isolate_count": 218,
+      "cohort_prevalence": 0.0216
+    },
+    {
+      "feature_name": "amr__blaCTX-M-1",
+      "amr_element_symbol": "blaCTX-M-1",
+      "gene_symbol": "bla_1",
+      "element_subtype": "AMR",
+      "class": "BETA-LACTAM",
+      "subclass": "CEPHALOSPORIN",
+      "cohort_isolate_count": 207,
+      "cohort_prevalence": 0.0205
+    },
+    {
+      "feature_name": "amr__parE_D475E",
+      "amr_element_symbol": "parE_D475E",
+      "gene_symbol": "parE",
+      "element_subtype": "POINT",
+      "class": "QUINOLONE",
+      "subclass": "QUINOLONE",
+      "cohort_isolate_count": 203,
+      "cohort_prevalence": 0.0201
+    },
+    {
+      "feature_name": "amr__blaHER-3",
+      "amr_element_symbol": "blaHER-3",
+      "gene_symbol": "blaP_1",
+      "element_subtype": "AMR",
+      "class": "BETA-LACTAM",
+      "subclass": "BETA-LACTAM",
+      "cohort_isolate_count": 182,
+      "cohort_prevalence": 0.018
+    },
+    {
+      "feature_name": "amr__blaCTX-M-27",
+      "amr_element_symbol": "blaCTX-M-27",
+      "gene_symbol": "bla_1",
+      "element_subtype": "AMR",
+      "class": "BETA-LACTAM",
+      "subclass": "CEPHALOSPORIN",
+      "cohort_isolate_count": 166,
+      "cohort_prevalence": 0.0164
+    },
+    {
+      "feature_name": "amr__aac(3)-IIe",
+      "amr_element_symbol": "aac(3)-IIe",
+      "gene_symbol": "yokD_1",
+      "element_subtype": "AMR",
+      "class": "AMINOGLYCOSIDE",
+      "subclass": "GENTAMICIN",
+      "cohort_isolate_count": 166,
+      "cohort_prevalence": 0.0164
+    },
+    {
+      "feature_name": "amr__aac(3)-IVa",
+      "amr_element_symbol": "aac(3)-IVa",
+      "gene_symbol": "yokD_1",
+      "element_subtype": "AMR",
+      "class": "AMINOGLYCOSIDE",
+      "subclass": "APRAMYCIN/GENTAMICIN/TOBRAMYCIN",
+      "cohort_isolate_count": 155,
+      "cohort_prevalence": 0.0154
+    },
+    {
+      "feature_name": "amr__aph(4)-Ia",
+      "amr_element_symbol": "aph(4)-Ia",
+      "gene_symbol": "hph_1",
+      "element_subtype": "AMR",
+      "class": "AMINOGLYCOSIDE",
+      "subclass": "HYGROMYCIN",
+      "cohort_isolate_count": 155,
+      "cohort_prevalence": 0.0154
+    },
+    {
+      "feature_name": "amr__blaTEM",
+      "amr_element_symbol": "blaTEM",
+      "gene_symbol": "bla_1",
+      "element_subtype": "AMR",
+      "class": "BETA-LACTAM",
+      "subclass": "BETA-LACTAM",
+      "cohort_isolate_count": 143,
+      "cohort_prevalence": 0.0142
+    },
+    {
+      "feature_name": "amr__tet(M)",
+      "amr_element_symbol": "tet(M)",
+      "gene_symbol": "tet(M)_1",
+      "element_subtype": "AMR",
+      "class": "TETRACYCLINE",
+      "subclass": "TETRACYCLINE",
+      "cohort_isolate_count": 132,
+      "cohort_prevalence": 0.0131
+    },
+    {
+      "feature_name": "amr__parE_I355T",
+      "amr_element_symbol": "parE_I355T",
+      "gene_symbol": "parE",
+      "element_subtype": "POINT",
+      "class": "QUINOLONE",
+      "subclass": "QUINOLONE",
+      "cohort_isolate_count": 127,
+      "cohort_prevalence": 0.0126
+    },
+    {
+      "feature_name": "amr__dfrA5",
+      "amr_element_symbol": "dfrA5",
+      "gene_symbol": "dhfrI_1",
+      "element_subtype": "AMR",
+      "class": "TRIMETHOPRIM",
+      "subclass": "TRIMETHOPRIM",
+      "cohort_isolate_count": 105,
+      "cohort_prevalence": 0.0104
+    },
+    {
+      "feature_name": "amr__aadA2",
+      "amr_element_symbol": "aadA2",
+      "gene_symbol": "ant1_1",
+      "element_subtype": "AMR",
+      "class": "AMINOGLYCOSIDE",
+      "subclass": "STREPTOMYCIN",
+      "cohort_isolate_count": 104,
+      "cohort_prevalence": 0.0103
+    },
+    {
+      "feature_name": "amr__blaNDM-5",
+      "amr_element_symbol": "blaNDM-5",
+      "gene_symbol": "blaNDM-1_1",
+      "element_subtype": "AMR",
+      "class": "BETA-LACTAM",
+      "subclass": "CARBAPENEM",
+      "cohort_isolate_count": 98,
+      "cohort_prevalence": 0.0097
+    },
+    {
+      "feature_name": "amr__blaCTX-M-55",
+      "amr_element_symbol": "blaCTX-M-55",
+      "gene_symbol": "bla_1",
+      "element_subtype": "AMR",
+      "class": "BETA-LACTAM",
+      "subclass": "CEPHALOSPORIN",
+      "cohort_isolate_count": 98,
+      "cohort_prevalence": 0.0097
+    },
+    {
+      "feature_name": "amr__lnu(F)",
+      "amr_element_symbol": "lnu(F)",
+      "gene_symbol": NaN,
+      "element_subtype": "AMR",
+      "class": "LINCOSAMIDE",
+      "subclass": "LINCOSAMIDE",
+      "cohort_isolate_count": 94,
+      "cohort_prevalence": 0.0093
+    },
+    {
+      "feature_name": "amr__parC_S57T",
+      "amr_element_symbol": "parC_S57T",
+      "gene_symbol": "parC",
+      "element_subtype": "POINT",
+      "class": "QUINOLONE",
+      "subclass": "QUINOLONE",
+      "cohort_isolate_count": 91,
+      "cohort_prevalence": 0.009
+    },
+    {
+      "feature_name": "amr__blaCTX-M-14",
+      "amr_element_symbol": "blaCTX-M-14",
+      "gene_symbol": "bla_1",
+      "element_subtype": "AMR",
+      "class": "BETA-LACTAM",
+      "subclass": "CEPHALOSPORIN",
+      "cohort_isolate_count": 91,
+      "cohort_prevalence": 0.009
+    },
+    {
+      "feature_name": "amr__erm(B)",
+      "amr_element_symbol": "erm(B)",
+      "gene_symbol": "erm",
+      "element_subtype": "AMR",
+      "class": "LINCOSAMIDE/MACROLIDE/STREPTOGRAMIN",
+      "subclass": "CLINDAMYCIN/ERYTHROMYCIN/STREPTOGRAMIN B",
+      "cohort_isolate_count": 80,
+      "cohort_prevalence": 0.0079
+    },
+    {
+      "feature_name": "amr__dfrA8",
+      "amr_element_symbol": "dfrA8",
+      "gene_symbol": "folA_2",
+      "element_subtype": "AMR",
+      "class": "TRIMETHOPRIM",
+      "subclass": "TRIMETHOPRIM",
+      "cohort_isolate_count": 77,
+      "cohort_prevalence": 0.0076
+    },
+    {
+      "feature_name": "amr__bleO",
+      "amr_element_symbol": "bleO",
+      "gene_symbol": "ble_1",
+      "element_subtype": "AMR",
+      "class": "BLEOMYCIN",
+      "subclass": "BLEOMYCIN",
+      "cohort_isolate_count": 64,
+      "cohort_prevalence": 0.0063
+    },
+    {
+      "feature_name": "amr__catB3",
+      "amr_element_symbol": "catB3",
+      "gene_symbol": "cat_1",
+      "element_subtype": "AMR",
+      "class": "PHENICOL",
+      "subclass": "CHLORAMPHENICOL",
+      "cohort_isolate_count": 59,
+      "cohort_prevalence": 0.0058
+    },
+    {
+      "feature_name": "amr__fosA7.5",
+      "amr_element_symbol": "fosA7.5",
+      "gene_symbol": "fosA_1",
+      "element_subtype": "AMR",
+      "class": "FOSFOMYCIN",
+      "subclass": "FOSFOMYCIN",
+      "cohort_isolate_count": 54,
+      "cohort_prevalence": 0.0054
+    },
+    {
+      "feature_name": "amr__mcr-1.1",
+      "amr_element_symbol": "mcr-1.1",
+      "gene_symbol": "mcr-1.1_1",
+      "element_subtype": "AMR",
+      "class": "COLISTIN",
+      "subclass": "COLISTIN",
+      "cohort_isolate_count": 54,
+      "cohort_prevalence": 0.0054
+    },
+    {
+      "feature_name": "amr__blaSHV-12",
+      "amr_element_symbol": "blaSHV-12",
+      "gene_symbol": "bla_1",
+      "element_subtype": "AMR",
+      "class": "BETA-LACTAM",
+      "subclass": "CEFIDEROCOL/CEPHALOSPORIN",
+      "cohort_isolate_count": 52,
+      "cohort_prevalence": 0.0052
+    },
+    {
+      "feature_name": "amr__fosA3",
+      "amr_element_symbol": "fosA3",
+      "gene_symbol": "fosA",
+      "element_subtype": "AMR",
+      "class": "FOSFOMYCIN",
+      "subclass": "FOSFOMYCIN",
+      "cohort_isolate_count": 50,
+      "cohort_prevalence": 0.005
+    },
+    {
+      "feature_name": "amr__ftsI_N337NYRIN",
+      "amr_element_symbol": "ftsI_N337NYRIN",
+      "gene_symbol": "ftsI",
+      "element_subtype": "POINT",
+      "class": "BETA-LACTAM",
+      "subclass": "AZTREONAM/CEFIDEROCOL/CEPHALOSPORIN",
+      "cohort_isolate_count": 45,
+      "cohort_prevalence": 0.0045
+    },
+    {
+      "feature_name": "amr__tet(C)",
+      "amr_element_symbol": "tet(C)",
+      "gene_symbol": "tetA_2",
+      "element_subtype": "AMR",
+      "class": "TETRACYCLINE",
+      "subclass": "TETRACYCLINE",
+      "cohort_isolate_count": 45,
+      "cohort_prevalence": 0.0045
+    },
+    {
+      "feature_name": "amr__aph(3')-IIa",
+      "amr_element_symbol": "aph(3')-IIa",
+      "gene_symbol": "neo_1",
+      "element_subtype": "AMR",
+      "class": "AMINOGLYCOSIDE",
+      "subclass": "KANAMYCIN",
+      "cohort_isolate_count": 40,
+      "cohort_prevalence": 0.004
+    },
+    {
+      "feature_name": "amr__rmtB1",
+      "amr_element_symbol": "rmtB1",
+      "gene_symbol": "rmtB_1",
+      "element_subtype": "AMR",
+      "class": "AMINOGLYCOSIDE",
+      "subclass": "AMINOGLYCOSIDE",
+      "cohort_isolate_count": 39,
+      "cohort_prevalence": 0.0039
+    },
+    {
+      "feature_name": "amr__blaCMY",
+      "amr_element_symbol": "blaCMY",
+      "gene_symbol": "ampC_2",
+      "element_subtype": "AMR",
+      "class": "BETA-LACTAM",
+      "subclass": "CEPHALOSPORIN",
+      "cohort_isolate_count": 38,
+      "cohort_prevalence": 0.0038
+    },
+    {
+      "feature_name": "amr__soxS_A12S",
+      "amr_element_symbol": "soxS_A12S",
+      "gene_symbol": "soxS",
+      "element_subtype": "POINT",
+      "class": "MULTIDRUG",
+      "subclass": "AMPICILLIN/CHLORAMPHENICOL/QUINOLONE/RIFAMPIN/TETRACYCLINE",
+      "cohort_isolate_count": 38,
+      "cohort_prevalence": 0.0038
+    },
+    {
+      "feature_name": "amr__nfsA_H11Y",
+      "amr_element_symbol": "nfsA_H11Y",
+      "gene_symbol": "nfsA",
+      "element_subtype": "POINT",
+      "class": "NITROFURAN",
+      "subclass": "NITROFURANTOIN",
+      "cohort_isolate_count": 37,
+      "cohort_prevalence": 0.0037
+    },
+    {
+      "feature_name": "amr__mef(B)",
+      "amr_element_symbol": "mef(B)",
+      "gene_symbol": NaN,
+      "element_subtype": "AMR",
+      "class": "MACROLIDE",
+      "subclass": "AZITHROMYCIN/ERYTHROMYCIN",
+      "cohort_isolate_count": 34,
+      "cohort_prevalence": 0.0034
+    },
+    {
+      "feature_name": "amr__oqxB",
+      "amr_element_symbol": "oqxB",
+      "gene_symbol": "oqxB3",
+      "element_subtype": "AMR",
+      "class": "PHENICOL/QUINOLONE",
+      "subclass": "PHENICOL/QUINOLONE",
+      "cohort_isolate_count": 34,
+      "cohort_prevalence": 0.0034
+    },
+    {
+      "feature_name": "amr__oqxA",
+      "amr_element_symbol": "oqxA",
+      "gene_symbol": "bepF",
+      "element_subtype": "AMR",
+      "class": "PHENICOL/QUINOLONE",
+      "subclass": "PHENICOL/QUINOLONE",
+      "cohort_isolate_count": 31,
+      "cohort_prevalence": 0.0031
+    },
+    {
+      "feature_name": "amr__dfrA15",
+      "amr_element_symbol": "dfrA15",
+      "gene_symbol": NaN,
+      "element_subtype": "AMR",
+      "class": "TRIMETHOPRIM",
+      "subclass": "TRIMETHOPRIM",
+      "cohort_isolate_count": 31,
+      "cohort_prevalence": 0.0031
+    },
+    {
+      "feature_name": "amr__ble",
+      "amr_element_symbol": "ble",
+      "gene_symbol": "ble_1",
+      "element_subtype": "AMR",
+      "class": "BLEOMYCIN",
+      "subclass": "BLEOMYCIN",
+      "cohort_isolate_count": 31,
+      "cohort_prevalence": 0.0031
+    },
+    {
+      "feature_name": "amr__tet(D)",
+      "amr_element_symbol": "tet(D)",
+      "gene_symbol": "tetA_1",
+      "element_subtype": "AMR",
+      "class": "TETRACYCLINE",
+      "subclass": "TETRACYCLINE",
+      "cohort_isolate_count": 30,
+      "cohort_prevalence": 0.003
+    },
+    {
+      "feature_name": "amr__mph(B)",
+      "amr_element_symbol": "mph(B)",
+      "gene_symbol": NaN,
+      "element_subtype": "AMR",
+      "class": "MACROLIDE",
+      "subclass": "ERYTHROMYCIN/SPIRAMYCIN/TELITHROMYCIN",
+      "cohort_isolate_count": 30,
+      "cohort_prevalence": 0.003
+    },
+    {
+      "feature_name": "amr__nfsA_G126R",
+      "amr_element_symbol": "nfsA_G126R",
+      "gene_symbol": "nfsA",
+      "element_subtype": "POINT",
+      "class": "NITROFURAN",
+      "subclass": "NITROFURANTOIN",
+      "cohort_isolate_count": 30,
+      "cohort_prevalence": 0.003
+    },
+    {
+      "feature_name": "amr__ere(A)",
+      "amr_element_symbol": "ere(A)",
+      "gene_symbol": NaN,
+      "element_subtype": "AMR",
+      "class": "MACROLIDE",
+      "subclass": "ERYTHROMYCIN",
+      "cohort_isolate_count": 29,
+      "cohort_prevalence": 0.0029
+    },
+    {
+      "feature_name": "amr__gyrA_D87G",
+      "amr_element_symbol": "gyrA_D87G",
+      "gene_symbol": "gyrA",
+      "element_subtype": "POINT",
+      "class": "QUINOLONE/TRICLOSAN",
+      "subclass": "QUINOLONE/TRICLOSAN",
+      "cohort_isolate_count": 28,
+      "cohort_prevalence": 0.0028
+    },
+    {
+      "feature_name": "amr__gar",
+      "amr_element_symbol": "gar",
+      "gene_symbol": NaN,
+      "element_subtype": "AMR",
+      "class": "AMINOGLYCOSIDE",
+      "subclass": "GENTAMICIN",
+      "cohort_isolate_count": 28,
+      "cohort_prevalence": 0.0028
+    },
+    {
+      "feature_name": "amr__blaSHV-1",
+      "amr_element_symbol": "blaSHV-1",
+      "gene_symbol": "bla_1",
+      "element_subtype": "AMR",
+      "class": "BETA-LACTAM",
+      "subclass": "BETA-LACTAM",
+      "cohort_isolate_count": 28,
+      "cohort_prevalence": 0.0028
+    },
+    {
+      "feature_name": "amr__ant(2'')-Ia",
+      "amr_element_symbol": "ant(2'')-Ia",
+      "gene_symbol": "aadB_1",
+      "element_subtype": "AMR",
+      "class": "AMINOGLYCOSIDE",
+      "subclass": "GENTAMICIN/KANAMYCIN/TOBRAMYCIN",
+      "cohort_isolate_count": 26,
+      "cohort_prevalence": 0.0026
+    },
+    {
+      "feature_name": "amr__blaCTX-M-32",
+      "amr_element_symbol": "blaCTX-M-32",
+      "gene_symbol": "bla_1",
+      "element_subtype": "AMR",
+      "class": "BETA-LACTAM",
+      "subclass": "CEPHALOSPORIN",
+      "cohort_isolate_count": 24,
+      "cohort_prevalence": 0.0024
+    },
+    {
+      "feature_name": "amr__blaHER",
+      "amr_element_symbol": "blaHER",
+      "gene_symbol": "blaP_1",
+      "element_subtype": "AMR",
+      "class": "BETA-LACTAM",
+      "subclass": "BETA-LACTAM",
+      "cohort_isolate_count": 23,
+      "cohort_prevalence": 0.0023
+    },
+    {
+      "feature_name": "amr__blaSHV-2A",
+      "amr_element_symbol": "blaSHV-2A",
+      "gene_symbol": "bla_1",
+      "element_subtype": "AMR",
+      "class": "BETA-LACTAM",
+      "subclass": "CEPHALOSPORIN",
+      "cohort_isolate_count": 22,
+      "cohort_prevalence": 0.0022
+    },
+    {
+      "feature_name": "amr__blaNDM-1",
+      "amr_element_symbol": "blaNDM-1",
+      "gene_symbol": "blaNDM-1",
+      "element_subtype": "AMR",
+      "class": "BETA-LACTAM",
+      "subclass": "CARBAPENEM",
+      "cohort_isolate_count": 22,
+      "cohort_prevalence": 0.0022
+    },
+    {
+      "feature_name": "amr__blaCMY-42",
+      "amr_element_symbol": "blaCMY-42",
+      "gene_symbol": "ampC_2",
+      "element_subtype": "AMR",
+      "class": "BETA-LACTAM",
+      "subclass": "CEPHALOSPORIN",
+      "cohort_isolate_count": 21,
+      "cohort_prevalence": 0.0021
+    },
+    {
+      "feature_name": "amr__cmlA5",
+      "amr_element_symbol": "cmlA5",
+      "gene_symbol": "cmlA5_1",
+      "element_subtype": "AMR",
+      "class": "PHENICOL",
+      "subclass": "CHLORAMPHENICOL",
+      "cohort_isolate_count": 21,
+      "cohort_prevalence": 0.0021
+    },
+    {
+      "feature_name": "amr__arr-3",
+      "amr_element_symbol": "arr-3",
+      "gene_symbol": NaN,
+      "element_subtype": "AMR",
+      "class": "RIFAMYCIN",
+      "subclass": "RIFAMYCIN",
+      "cohort_isolate_count": 20,
+      "cohort_prevalence": 0.002
+    },
+    {
+      "feature_name": "amr__aph(6)-Ic",
+      "amr_element_symbol": "aph(6)-Ic",
+      "gene_symbol": NaN,
+      "element_subtype": "AMR",
+      "class": "AMINOGLYCOSIDE",
+      "subclass": "STREPTOMYCIN",
+      "cohort_isolate_count": 20,
+      "cohort_prevalence": 0.002
+    },
+    {
+      "feature_name": "amr__blaCTX-M-65",
+      "amr_element_symbol": "blaCTX-M-65",
+      "gene_symbol": "bla_1",
+      "element_subtype": "AMR",
+      "class": "BETA-LACTAM",
+      "subclass": "CEPHALOSPORIN",
+      "cohort_isolate_count": 20,
+      "cohort_prevalence": 0.002
+    },
+    {
+      "feature_name": "amr__ftsI_I336IKYRI",
+      "amr_element_symbol": "ftsI_I336IKYRI",
+      "gene_symbol": "ftsI",
+      "element_subtype": "POINT",
+      "class": "BETA-LACTAM",
+      "subclass": "AZTREONAM/CEFIDEROCOL/CEPHALOSPORIN",
+      "cohort_isolate_count": 19,
+      "cohort_prevalence": 0.0019
+    },
+    {
+      "feature_name": "amr__parE_E460D",
+      "amr_element_symbol": "parE_E460D",
+      "gene_symbol": "parE",
+      "element_subtype": "POINT",
+      "class": "QUINOLONE",
+      "subclass": "QUINOLONE",
+      "cohort_isolate_count": 19,
+      "cohort_prevalence": 0.0019
+    },
+    {
+      "feature_name": "amr__gyrA_S83A",
+      "amr_element_symbol": "gyrA_S83A",
+      "gene_symbol": "gyrA",
+      "element_subtype": "POINT",
+      "class": "QUINOLONE",
+      "subclass": "QUINOLONE",
+      "cohort_isolate_count": 19,
+      "cohort_prevalence": 0.0019
+    },
+    {
+      "feature_name": "amr__blaTEM-52",
+      "amr_element_symbol": "blaTEM-52",
+      "gene_symbol": "bla_1",
+      "element_subtype": "AMR",
+      "class": "BETA-LACTAM",
+      "subclass": "CEPHALOSPORIN",
+      "cohort_isolate_count": 19,
+      "cohort_prevalence": 0.0019
+    },
+    {
+      "feature_name": "amr__folP_F28L",
+      "amr_element_symbol": "folP_F28L",
+      "gene_symbol": "folP_1",
+      "element_subtype": "POINT",
+      "class": "SULFONAMIDE",
+      "subclass": "SULFONAMIDE",
+      "cohort_isolate_count": 18,
+      "cohort_prevalence": 0.0018
+    },
+    {
+      "feature_name": "amr__blaDHA-1",
+      "amr_element_symbol": "blaDHA-1",
+      "gene_symbol": "ampC_2",
+      "element_subtype": "AMR",
+      "class": "BETA-LACTAM",
+      "subclass": "CEPHALOSPORIN",
+      "cohort_isolate_count": 17,
+      "cohort_prevalence": 0.0017
+    },
+    {
+      "feature_name": "amr__pmrB_V161G",
+      "amr_element_symbol": "pmrB_V161G",
+      "gene_symbol": "basS",
+      "element_subtype": "POINT",
+      "class": "COLISTIN",
+      "subclass": "COLISTIN",
+      "cohort_isolate_count": 16,
+      "cohort_prevalence": 0.0016
+    },
+    {
+      "feature_name": "amr__lnu(A)",
+      "amr_element_symbol": "lnu(A)",
+      "gene_symbol": "linA_1",
+      "element_subtype": "AMR",
+      "class": "LINCOSAMIDE",
+      "subclass": "LINCOSAMIDE",
+      "cohort_isolate_count": 16,
+      "cohort_prevalence": 0.0016
+    },
+    {
+      "feature_name": "amr__parC_A56T",
+      "amr_element_symbol": "parC_A56T",
+      "gene_symbol": "parC",
+      "element_subtype": "POINT",
+      "class": "QUINOLONE",
+      "subclass": "QUINOLONE",
+      "cohort_isolate_count": 16,
+      "cohort_prevalence": 0.0016
+    },
+    {
+      "feature_name": "amr__arr-2",
+      "amr_element_symbol": "arr-2",
+      "gene_symbol": NaN,
+      "element_subtype": "AMR",
+      "class": "RIFAMYCIN",
+      "subclass": "RIFAMYCIN",
+      "cohort_isolate_count": 16,
+      "cohort_prevalence": 0.0016
+    },
+    {
+      "feature_name": "amr__parC_S80R",
+      "amr_element_symbol": "parC_S80R",
+      "gene_symbol": "parC",
+      "element_subtype": "POINT",
+      "class": "QUINOLONE",
+      "subclass": "QUINOLONE",
+      "cohort_isolate_count": 16,
+      "cohort_prevalence": 0.0016
+    },
+    {
+      "feature_name": "amr__lnu(G)",
+      "amr_element_symbol": "lnu(G)",
+      "gene_symbol": NaN,
+      "element_subtype": "AMR",
+      "class": "LINCOSAMIDE",
+      "subclass": "LINCOSAMIDE",
+      "cohort_isolate_count": 15,
+      "cohort_prevalence": 0.0015
+    },
+    {
+      "feature_name": "amr__gyrA_D87N",
+      "amr_element_symbol": "gyrA_D87N",
+      "gene_symbol": "gyrA",
+      "element_subtype": "POINT",
+      "class": "QUINOLONE",
+      "subclass": "QUINOLONE",
+      "cohort_isolate_count": 15,
+      "cohort_prevalence": 0.0015
+    },
+    {
+      "feature_name": "amr__cirA_R86S",
+      "amr_element_symbol": "cirA_R86S",
+      "gene_symbol": "cirA_1",
+      "element_subtype": "POINT",
+      "class": "BETA-LACTAM",
+      "subclass": "CEFIDEROCOL",
+      "cohort_isolate_count": 15,
+      "cohort_prevalence": 0.0015
+    },
+    {
+      "feature_name": "amr__blaTEM-176",
+      "amr_element_symbol": "blaTEM-176",
+      "gene_symbol": "bla_1",
+      "element_subtype": "AMR",
+      "class": "BETA-LACTAM",
+      "subclass": "BETA-LACTAM",
+      "cohort_isolate_count": 15,
+      "cohort_prevalence": 0.0015
+    },
+    {
+      "feature_name": "amr__dfrA27",
+      "amr_element_symbol": "dfrA27",
+      "gene_symbol": NaN,
+      "element_subtype": "AMR",
+      "class": "TRIMETHOPRIM",
+      "subclass": "TRIMETHOPRIM",
+      "cohort_isolate_count": 15,
+      "cohort_prevalence": 0.0015
+    },
+    {
+      "feature_name": "amr__catA2",
+      "amr_element_symbol": "catA2",
+      "gene_symbol": "cmlA_1",
+      "element_subtype": "AMR",
+      "class": "PHENICOL",
+      "subclass": "CHLORAMPHENICOL",
+      "cohort_isolate_count": 15,
+      "cohort_prevalence": 0.0015
+    },
+    {
+      "feature_name": "amr__gyrA_D87Y",
+      "amr_element_symbol": "gyrA_D87Y",
+      "gene_symbol": "gyrA",
+      "element_subtype": "POINT",
+      "class": "QUINOLONE",
+      "subclass": "QUINOLONE",
+      "cohort_isolate_count": 14,
+      "cohort_prevalence": 0.0014
+    },
+    {
+      "feature_name": "amr__blaTEM-135",
+      "amr_element_symbol": "blaTEM-135",
+      "gene_symbol": "bla_1",
+      "element_subtype": "AMR",
+      "class": "BETA-LACTAM",
+      "subclass": "BETA-LACTAM",
+      "cohort_isolate_count": 13,
+      "cohort_prevalence": 0.0013
+    },
+    {
+      "feature_name": "amr__ant(3'')",
+      "amr_element_symbol": "ant(3'')",
+      "gene_symbol": "ant1_1",
+      "element_subtype": "AMR",
+      "class": "AMINOGLYCOSIDE",
+      "subclass": "SPECTINOMYCIN/STREPTOMYCIN",
+      "cohort_isolate_count": 13,
+      "cohort_prevalence": 0.0013
+    },
+    {
+      "feature_name": "amr__aadA16",
+      "amr_element_symbol": "aadA16",
+      "gene_symbol": "ant1_2",
+      "element_subtype": "AMR",
+      "class": "AMINOGLYCOSIDE",
+      "subclass": "STREPTOMYCIN",
+      "cohort_isolate_count": 13,
+      "cohort_prevalence": 0.0013
+    },
+    {
+      "feature_name": "amr__mcr-9.1",
+      "amr_element_symbol": "mcr-9.1",
+      "gene_symbol": "mcr-9.1_1",
+      "element_subtype": "AMR",
+      "class": "COLISTIN",
+      "subclass": "COLISTIN",
+      "cohort_isolate_count": 13,
+      "cohort_prevalence": 0.0013
+    },
+    {
+      "feature_name": "amr__parE_S458T",
+      "amr_element_symbol": "parE_S458T",
+      "gene_symbol": "parE",
+      "element_subtype": "POINT",
+      "class": "QUINOLONE",
+      "subclass": "QUINOLONE",
+      "cohort_isolate_count": 13,
+      "cohort_prevalence": 0.0013
+    },
+    {
+      "feature_name": "amr__qepA4",
+      "amr_element_symbol": "qepA4",
+      "gene_symbol": "qepA4_1",
+      "element_subtype": "AMR",
+      "class": "QUINOLONE",
+      "subclass": "QUINOLONE",
+      "cohort_isolate_count": 12,
+      "cohort_prevalence": 0.0012
+    },
+    {
+      "feature_name": "amr__qnrS2",
+      "amr_element_symbol": "qnrS2",
+      "gene_symbol": NaN,
+      "element_subtype": "AMR",
+      "class": "QUINOLONE",
+      "subclass": "QUINOLONE",
+      "cohort_isolate_count": 11,
+      "cohort_prevalence": 0.0011
+    },
+    {
+      "feature_name": "amr__blaCTX-M-8",
+      "amr_element_symbol": "blaCTX-M-8",
+      "gene_symbol": "bla_1",
+      "element_subtype": "AMR",
+      "class": "BETA-LACTAM",
+      "subclass": "CEPHALOSPORIN",
+      "cohort_isolate_count": 11,
+      "cohort_prevalence": 0.0011
+    },
+    {
+      "feature_name": "amr__oqxA2",
+      "amr_element_symbol": "oqxA2",
+      "gene_symbol": "bepF",
+      "element_subtype": "AMR",
+      "class": "PHENICOL/QUINOLONE",
+      "subclass": "PHENICOL/QUINOLONE",
+      "cohort_isolate_count": 11,
+      "cohort_prevalence": 0.0011
+    },
+    {
+      "feature_name": "amr__blaTEM-30",
+      "amr_element_symbol": "blaTEM-30",
+      "gene_symbol": "bla_2",
+      "element_subtype": "AMR",
+      "class": "BETA-LACTAM",
+      "subclass": "BETA-LACTAM",
+      "cohort_isolate_count": 11,
+      "cohort_prevalence": 0.0011
+    },
+    {
+      "feature_name": "amr__ampC",
+      "amr_element_symbol": "ampC",
+      "gene_symbol": "ampC_1",
+      "element_subtype": "AMR",
+      "class": "BETA-LACTAM",
+      "subclass": "BETA-LACTAM",
+      "cohort_isolate_count": 11,
+      "cohort_prevalence": 0.0011
+    },
+    {
+      "feature_name": "amr__qnrB19",
+      "amr_element_symbol": "qnrB19",
+      "gene_symbol": NaN,
+      "element_subtype": "AMR",
+      "class": "QUINOLONE",
+      "subclass": "QUINOLONE",
+      "cohort_isolate_count": 10,
+      "cohort_prevalence": 0.001
+    },
+    {
+      "feature_name": "amr__blaCARB-2",
+      "amr_element_symbol": "blaCARB-2",
+      "gene_symbol": "pse1_2",
+      "element_subtype": "AMR",
+      "class": "BETA-LACTAM",
+      "subclass": "BETA-LACTAM",
+      "cohort_isolate_count": 10,
+      "cohort_prevalence": 0.001
+    },
+    {
+      "feature_name": "amr__estT",
+      "amr_element_symbol": "estT",
+      "gene_symbol": "rdmC",
+      "element_subtype": "AMR",
+      "class": "MACROLIDE",
+      "subclass": "TYLOSIN",
+      "cohort_isolate_count": 10,
+      "cohort_prevalence": 0.001
+    },
+    {
+      "feature_name": "amr__qnrA1",
+      "amr_element_symbol": "qnrA1",
+      "gene_symbol": NaN,
+      "element_subtype": "AMR",
+      "class": "QUINOLONE",
+      "subclass": "QUINOLONE",
+      "cohort_isolate_count": 10,
+      "cohort_prevalence": 0.001
+    },
+    {
+      "feature_name": "amr__acrB_R620C",
+      "amr_element_symbol": "acrB_R620C",
+      "gene_symbol": "acrB_1",
+      "element_subtype": "POINT",
+      "class": "TETRACYCLINE",
+      "subclass": "TIGECYCLINE",
+      "cohort_isolate_count": 3,
+      "cohort_prevalence": 0.0003
+    },
+    {
+      "feature_name": "amr__tet(H)",
+      "amr_element_symbol": "tet(H)",
+      "gene_symbol": "tetA_1",
+      "element_subtype": "AMR",
+      "class": "TETRACYCLINE",
+      "subclass": "TETRACYCLINE",
+      "cohort_isolate_count": 2,
+      "cohort_prevalence": 0.0002
+    },
+    {
+      "feature_name": "amr__tet(E)",
+      "amr_element_symbol": "tet(E)",
+      "gene_symbol": "tetA_2",
+      "element_subtype": "AMR",
+      "class": "TETRACYCLINE",
+      "subclass": "TETRACYCLINE",
+      "cohort_isolate_count": 1,
+      "cohort_prevalence": 0.0001
+    },
+    {
+      "feature_name": "amr__tet(X5)",
+      "amr_element_symbol": "tet(X5)",
+      "gene_symbol": "tetX2",
+      "element_subtype": "AMR",
+      "class": "TETRACYCLINE",
+      "subclass": "TIGECYCLINE",
+      "cohort_isolate_count": 1,
+      "cohort_prevalence": 0.0001
+    }
+  ],
+  "meta_features": [
+    {
+      "feature_name": "tet_meta__n_tet_hits",
+      "description": "Count of TETRACYCLINE-class AMRFinderPlus hits"
+    },
+    {
+      "feature_name": "tet_meta__n_complete_tet_hits",
+      "description": "Count of functional TETRACYCLINE hits (coverage>=80% and not PARTIAL/INTERNAL_STOP)"
+    },
+    {
+      "feature_name": "tet_meta__has_partial_or_stop_tet",
+      "description": "Indicator for partial or internal-stop TETRACYCLINE hit"
+    },
+    {
+      "feature_name": "tet_meta__max_tet_identity",
+      "description": "Maximum sequence identity (%) among TETRACYCLINE hits"
+    },
+    {
+      "feature_name": "tet_meta__max_tet_coverage",
+      "description": "Maximum sequence coverage (%) among TETRACYCLINE hits"
+    },
+    {
+      "feature_name": "tet_meta__n_efflux_multidrug_hits",
+      "description": "Count of distinct EFFLUX/MULTIDRUG elements"
+    },
+    {
+      "feature_name": "tet_meta__total_amr_gene_burden",
+      "description": "Total distinct AMR elements detected across all drug classes"
+    }
+  ]
+}

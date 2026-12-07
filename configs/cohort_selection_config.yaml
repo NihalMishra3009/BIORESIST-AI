@@ -1,0 +1,39 @@
+project: BioResist-AI
+phase: Phase 1 approved candidate cohort specification
+created_at_utc: '2026-12-07T18:29:34.417360+00:00'
+data_source:
+  primary: EMBL-EBI AMR Portal
+  release: 2026-07
+  manifest_path: data/raw/source_manifest.json
+  lineage_cross_check: NCBI Pathogen Detection PDG000000004.6503
+  lineage_manifest_path: data/external/ncbi_pathogen_detection/source_manifest.json
+organism:
+  species: Escherichia coli
+  exact_match_only: true
+join_strategy:
+  observation_unit:
+  - BioSample_ID
+  - assembly_ID
+  - antibiotic_ontology
+  primary_join: Join phenotype.parquet and genotype.parquet on (BioSample_ID, assembly_ID);
+    do NOT use phenotype_genotype_merged.parquet alone because it drops isolates lacking
+    matching-subclass AMR genes.
+selected_antibiotic:
+  antibiotic_ontology: ARO_0000051
+  antibiotic_name: tetracycline
+  rationale: "Selected `tetracycline` (`ARO_0000051`) \u2014 GREEN tier: 10161 matched\
+    \ units (99.40% genotype coverage), 9813 CLSI R/S units (3712 R, 6101 S, 66 I),\
+    \ 4107 SNP-clustered R/S units across 2065 independent NCBI PDS clusters (948\
+    \ minority-class clusters), CLSI/EUCAST concordance=1.0, MIC coverage=97.30%."
+  feasibility_tier: GREEN
+label_policy:
+  primary_target: Binary Resistant (R) vs Susceptible (S) using Updated_phenotype_CLSI
+    (with sensitivity check against Updated_phenotype_EUCAST and original resistance_phenotype)
+  intermediate_handling: Exclude Intermediate (I), SDD, and non-susceptible from primary
+    binary training; retain and report exact counts
+  secondary_sir_decision: "OPEN \u2014 evaluate after Phase 2 QC/harmonization audit"
+lineage_policy:
+  grouping_source: NCBI Pathogen Detection SNP cluster (PDS_acc)
+  unclustered_isolates_rule: Do not treat isolates lacking a PDS_acc cluster as independent
+    unless lineage membership is verified; keep primary lineage-aware split on PDS-clustered
+    isolates and evaluate unclustered isolates separately if included.

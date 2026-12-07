@@ -1,0 +1,17 @@
+release: "2026-07"
+prefix: "https://ftp.ebi.ac.uk/pub/databases/amr_portal/releases/2026-07"
+files:
+  - name: genotypes.parquet
+    format: parquet
+  - name: genotypes.csv.gz
+    format: csv
+  - name: phenotypes.parquet
+    format: parquet
+  - name: phenotypes.csv.gz
+    format: csv
+  - name: phenotype_genotype_merged.parquet
+    format: parquet
+  - name: phenotype_genotype_merged.csv.gz
+    format: csv
+  - name: portal.duckdb
+    format: duckdb

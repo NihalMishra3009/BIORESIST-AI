@@ -1,0 +1,11 @@
+{
+  "source_name": "NCBI Pathogen Detection (Escherichia coli / Shigella)",
+  "pdg_release": "PDG000000004.6503",
+  "url": "https://ftp.ncbi.nlm.nih.gov/pathogen/Results/Escherichia_coli_Shigella/latest_snps/Clusters/PDG000000004.6503.reference_target.cluster_list.tsv",
+  "local_path": "data/external/ncbi_pathogen_detection/PDG000000004.6503.reference_target.cluster_list.tsv",
+  "retrieved_at_utc": "2026-12-07T18:22:23.333853+00:00",
+  "size_bytes": 22425287,
+  "md5": "e9ed48d6ec7490d3b89023732a905ef4",
+  "sha256": "b91c17ae0a87a7b8709a87ca443ff43f22336bc5e1ddf9d350f2cb4568d570a6",
+  "purpose": "Genomic SNP cluster (PDS_acc) cross-check for lineage-aware splitting"
+}

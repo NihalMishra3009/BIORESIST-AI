@@ -1,0 +1,41 @@
+{
+  "generated_at_utc": "2026-12-07T18:32:00.194967+00:00",
+  "organism": "Escherichia coli",
+  "antibiotic_name": "tetracycline",
+  "antibiotic_ontology": "ARO_0000051",
+  "observation_unit": [
+    "BioSample_ID",
+    "assembly_ID",
+    "antibiotic_ontology"
+  ],
+  "conflict_resolution_rule": "Exclude any (BioSample_ID, assembly_ID, antibiotic_ontology) unit with conflicting Updated_phenotype_CLSI labels or conflicting resistance_phenotype R/S labels.",
+  "deduplication_priority": [
+    "1. Non-null Updated_phenotype_CLSI",
+    "2. Non-null quantitative measurement",
+    "3. Laboratory typing method priority: broth dilution > agar dilution > E-test > disk diffusion"
+  ],
+  "harmonization_rule": {
+    "primary": "Updated_phenotype_CLSI in {resistant, susceptible}",
+    "fallback": "resistance_phenotype in {resistant, susceptible} when Updated_phenotype_CLSI is null and no ambiguous censored MIC exists; flagged via dq_missing_clsi_reinterpretation=True",
+    "intermediate_handling": "Retained in data/processed/tetracycline_full_audited.parquet (n=66) and excluded from primary binary modeling",
+    "secondary_sir_recommendation": "Defer 3-class S/I/R modeling: only 66 Intermediate units (0.65% of binary R+S), which is below the Phase 1 minimum minority-class heuristic (>=50) after lineage splitting."
+  },
+  "counts": {
+    "raw_species_antibiotic_rows": 10844,
+    "matched_genotype_units_initial": 10161,
+    "concordant_duplicate_units_deduplicated": 35,
+    "excluded_by_reason": {
+      "missing_assembly_id": 581,
+      "intermediate_excluded_from_binary": 66,
+      "missing_genotype_annotations": 61,
+      "irreconcilable_ast_conflict": 2,
+      "ambiguous_censored_mic": 1
+    },
+    "retained_intermediate_units": 66,
+    "clean_binary_units": 10092,
+    "clean_binary_resistant": 3863,
+    "clean_binary_susceptible": 6229,
+    "clean_binary_pds_clustered_units": 4239,
+    "clean_binary_unique_pds_clusters": 2122
+  }
+}

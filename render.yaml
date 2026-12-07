@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: bioresist-ai-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/ready
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: LOG_LEVEL
+        value: INFO
+      - key: ARTIFACTS_DIR
+        value: /app/artifacts
+      - key: DATA_DIR
+        value: /app/data
+      - key: CORS_ORIGINS
+        value: https://your-bioresist-frontend.vercel.app

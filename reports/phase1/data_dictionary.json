@@ -1,0 +1,654 @@
+{
+  "generated_at_utc": "2026-12-07T18:29:20.579346+00:00",
+  "target_species": "Escherichia coli",
+  "views": {
+    "phenotype.parquet": {
+      "num_rows": 1714486,
+      "num_row_groups": 14,
+      "columns": [
+        {
+          "name": "BioSample_ID",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "SRA_accession",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "assembly_ID",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "collection_year",
+          "arrow_type": "int32",
+          "nullable": true
+        },
+        {
+          "name": "ISO_country_code",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "host",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "host_age",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "host_sex",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "isolate",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "isolation_source",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "isolation_source_category",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "isolation_latitude",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "isolation_longitude",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "genus",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "organism",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "AMR_associated_publications",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Updated_phenotype_CLSI",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Updated_phenotype_EUCAST",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "used_ECOFF",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "database",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "antibiotic_name",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "ast_standard",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "laboratory_typing_method",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "measurement",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "measurement_sign",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "measurement_units",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "platform",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "resistance_phenotype",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "species",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "antibiotic_ontology",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "antibiotic_ontology_link",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "country",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "geographical_region",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "geographical_subregion",
+          "arrow_type": "string",
+          "nullable": true
+        }
+      ]
+    },
+    "genotype.parquet": {
+      "num_rows": 1370205,
+      "num_row_groups": 12,
+      "columns": [
+        {
+          "name": "BioSample_ID",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "assembly_ID",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "genus",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "species",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "organism",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "isolate",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "taxon_id",
+          "arrow_type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "region",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "region_start",
+          "arrow_type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "region_end",
+          "arrow_type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "strand",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "_bin",
+          "arrow_type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "id",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "gene_symbol",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "amr_element_symbol",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "element_type",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "element_subtype",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "class",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "subclass",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "split_subclass",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "antibiotic_name",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "antibiotic_ontology",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "antibiotic_ontology_link",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "amrfinderplus_method",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "reference_accession",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "reference_name",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "reference_sequence_coverage",
+          "arrow_type": "decimal128(5, 2)",
+          "nullable": true
+        },
+        {
+          "name": "reference_sequence_identity",
+          "arrow_type": "decimal128(5, 2)",
+          "nullable": true
+        },
+        {
+          "name": "HMM_evidence_accession",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "HMM_evidence_link",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "HMM_evidence_description",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "annotation_tool_version",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "annotation_tool_mode",
+          "arrow_type": "string",
+          "nullable": true
+        }
+      ]
+    },
+    "phenotype_genotype_merged.parquet": {
+      "num_rows": 109338,
+      "num_row_groups": 1,
+      "columns": [
+        {
+          "name": "BioSample_ID",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "assembly_ID",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "antibiotic_ontology",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "SRA_accession",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "collection_year",
+          "arrow_type": "int32",
+          "nullable": true
+        },
+        {
+          "name": "ISO_country_code",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "host",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "host_age",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "host_sex",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "isolation_source",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "isolation_source_category",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "isolation_latitude",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "isolation_longitude",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "AMR_associated_publications",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "used_ECOFF",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "database",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "antibiotic_name",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "ast_standard",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "laboratory_typing_method",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "measurement",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "measurement_sign",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "measurement_units",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "platform",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "resistance_phenotype",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "antibiotic_ontology_link",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "country",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "geographical_region",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "geographical_subregion",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "genus",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "species",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "organism",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "isolate",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "taxon_id",
+          "arrow_type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "region",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "region_start",
+          "arrow_type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "region_end",
+          "arrow_type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "strand",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "id",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "gene_symbol",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "amr_element_symbol",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "element_type",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "element_subtype",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "class",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "subclass",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "split_subclass",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "amrfinderplus_method",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "reference_accession",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "reference_name",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "reference_sequence_coverage",
+          "arrow_type": "decimal128(5, 2)",
+          "nullable": true
+        },
+        {
+          "name": "reference_sequence_identity",
+          "arrow_type": "decimal128(5, 2)",
+          "nullable": true
+        },
+        {
+          "name": "HMM_evidence_accession",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "HMM_evidence_link",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "HMM_evidence_description",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "annotation_tool_version",
+          "arrow_type": "string",
+          "nullable": true
+        },
+        {
+          "name": "annotation_tool_mode",
+          "arrow_type": "string",
+          "nullable": true
+        }
+      ]
+    },
+    "PDG000000004.6503.reference_target.cluster_list.tsv": {
+      "columns": [
+        {
+          "name": "PDS_acc",
+          "pandas_dtype": "str"
+        },
+        {
+          "name": "target_acc",
+          "pandas_dtype": "str"
+        },
+        {
+          "name": "biosample_acc",
+          "pandas_dtype": "str"
+        },
+        {
+          "name": "gencoll_acc",
+          "pandas_dtype": "str"
+        }
+      ]
+    }
+  }
+}

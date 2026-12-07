@@ -1,0 +1,1665 @@
+{
+  "generated_at_utc": "2026-12-07T18:42:14.236626+00:00",
+  "calibration_selection": {
+    "logistic_regression": {
+      "selected_method": "platt_sigmoid",
+      "val_cv": {
+        "uncalibrated": {
+          "val_oof_brier": 0.01831,
+          "val_oof_ece": 0.01099
+        },
+        "platt_sigmoid": {
+          "val_oof_brier": 0.01812,
+          "val_oof_ece": 0.00323
+        },
+        "isotonic": {
+          "val_oof_brier": 0.01912,
+          "val_oof_ece": 0.01096
+        }
+      }
+    },
+    "random_forest": {
+      "selected_method": "isotonic",
+      "val_cv": {
+        "uncalibrated": {
+          "val_oof_brier": 0.01877,
+          "val_oof_ece": 0.01781
+        },
+        "platt_sigmoid": {
+          "val_oof_brier": 0.01806,
+          "val_oof_ece": 0.00653
+        },
+        "isotonic": {
+          "val_oof_brier": 0.01794,
+          "val_oof_ece": 0.00485
+        }
+      }
+    }
+  },
+  "frozen_thresholds": {
+    "logistic_regression": {
+      "decision_threshold": 0.44,
+      "val_mcc_at_threshold": 0.9637,
+      "uncertainty_low": 0.34,
+      "uncertainty_high": 0.54
+    },
+    "random_forest": {
+      "decision_threshold": 0.5,
+      "val_mcc_at_threshold": 0.9662,
+      "uncertainty_low": 0.4,
+      "uncertainty_high": 0.6
+    },
+    "ood": {
+      "ood_l1_distance_threshold": 8,
+      "val_l1_p50": 0.0,
+      "val_l1_p95": 4.699999999999932,
+      "val_l1_p99": 8.0,
+      "rare_tet_marker_min_train_count": 3
+    }
+  },
+  "shap_verification": {
+    "lr_base_value": -0.369779,
+    "lr_max_additivity_error": 6.661338147750939e-16,
+    "rf_base_value": 0.422088,
+    "rf_max_additivity_error": 2.55351295663786e-15
+  },
+  "metrics_by_split": {
+    "val_calibration": {
+      "rule_baseline": {
+        "n": 847,
+        "tp": 342,
+        "fp": 4,
+        "tn": 485,
+        "fn": 16,
+        "ci_method": "cluster_bootstrap_1000",
+        "balanced_accuracy": 0.9736,
+        "balanced_accuracy_ci95": [
+          0.9578,
+          0.9862
+        ],
+        "sensitivity": 0.9553,
+        "sensitivity_ci95": [
+          0.9263,
+          0.9794
+        ],
+        "specificity": 0.9918,
+        "specificity_ci95": [
+          0.9795,
+          1.0
+        ],
+        "mcc": 0.9518,
+        "mcc_ci95": [
+          0.9247,
+          0.9745
+        ],
+        "very_major_error_rate": 0.0447,
+        "very_major_error_rate_ci95": [
+          0.0206,
+          0.0737
+        ],
+        "major_error_rate": 0.0082,
+        "major_error_rate_ci95": [
+          0.0,
+          0.0205
+        ]
+      },
+      "logistic_regression": {
+        "n": 847,
+        "tp": 348,
+        "fp": 5,
+        "tn": 484,
+        "fn": 10,
+        "ci_method": "cluster_bootstrap_1000",
+        "balanced_accuracy": 0.9809,
+        "balanced_accuracy_ci95": [
+          0.9713,
+          0.9906
+        ],
+        "sensitivity": 0.9721,
+        "sensitivity_ci95": [
+          0.9565,
+          0.9886
+        ],
+        "specificity": 0.9898,
+        "specificity_ci95": [
+          0.977,
+          0.9983
+        ],
+        "mcc": 0.9637,
+        "mcc_ci95": [
+          0.9439,
+          0.9823
+        ],
+        "very_major_error_rate": 0.0279,
+        "very_major_error_rate_ci95": [
+          0.0114,
+          0.0435
+        ],
+        "major_error_rate": 0.0102,
+        "major_error_rate_ci95": [
+          0.0017,
+          0.023
+        ],
+        "pr_auc": 0.9821,
+        "pr_auc_ci95": [
+          0.965,
+          0.9947
+        ],
+        "brier_score": 0.0179,
+        "brier_score_ci95": [
+          0.0094,
+          0.0266
+        ],
+        "ece": 0.004,
+        "ece_ci95": [
+          0.0044,
+          0.0176
+        ]
+      },
+      "random_forest": {
+        "n": 847,
+        "tp": 348,
+        "fp": 4,
+        "tn": 485,
+        "fn": 10,
+        "ci_method": "cluster_bootstrap_1000",
+        "balanced_accuracy": 0.9819,
+        "balanced_accuracy_ci95": [
+          0.973,
+          0.9916
+        ],
+        "sensitivity": 0.9721,
+        "sensitivity_ci95": [
+          0.9565,
+          0.9886
+        ],
+        "specificity": 0.9918,
+        "specificity_ci95": [
+          0.9795,
+          1.0
+        ],
+        "mcc": 0.9662,
+        "mcc_ci95": [
+          0.9484,
+          0.9838
+        ],
+        "very_major_error_rate": 0.0279,
+        "very_major_error_rate_ci95": [
+          0.0114,
+          0.0435
+        ],
+        "major_error_rate": 0.0082,
+        "major_error_rate_ci95": [
+          0.0,
+          0.0205
+        ],
+        "pr_auc": 0.9845,
+        "pr_auc_ci95": [
+          0.975,
+          0.9932
+        ],
+        "brier_score": 0.016,
+        "brier_score_ci95": [
+          0.0077,
+          0.0245
+        ],
+        "ece": 0.0,
+        "ece_ci95": [
+          0.0016,
+          0.013
+        ]
+      },
+      "comparison_b_marker_vs_ast_counts": {
+        "concordant_no_marker_S": 485,
+        "concordant_marker_R": 342,
+        "no_marker_pheno_R": 16,
+        "marker_detected_pheno_S": 4
+      },
+      "comparison_c_lr_vs_marker_counts": {
+        "agree_S": 494,
+        "agree_R": 346,
+        "model_R_marker_absent": 7
+      },
+      "comparison_c_rf_vs_marker_counts": {
+        "agree_S": 495,
+        "agree_R": 346,
+        "model_R_marker_absent": 6
+      }
+    },
+    "test_lineage_disjoint": {
+      "rule_baseline": {
+        "n": 845,
+        "tp": 344,
+        "fp": 8,
+        "tn": 480,
+        "fn": 13,
+        "ci_method": "cluster_bootstrap_1000",
+        "balanced_accuracy": 0.9736,
+        "balanced_accuracy_ci95": [
+          0.9592,
+          0.9847
+        ],
+        "sensitivity": 0.9636,
+        "sensitivity_ci95": [
+          0.9371,
+          0.9825
+        ],
+        "specificity": 0.9836,
+        "specificity_ci95": [
+          0.9708,
+          0.994
+        ],
+        "mcc": 0.949,
+        "mcc_ci95": [
+          0.9225,
+          0.9698
+        ],
+        "very_major_error_rate": 0.0364,
+        "very_major_error_rate_ci95": [
+          0.0175,
+          0.0629
+        ],
+        "major_error_rate": 0.0164,
+        "major_error_rate_ci95": [
+          0.006,
+          0.0292
+        ]
+      },
+      "logistic_regression": {
+        "n": 845,
+        "tp": 351,
+        "fp": 11,
+        "tn": 477,
+        "fn": 6,
+        "ci_method": "cluster_bootstrap_1000",
+        "balanced_accuracy": 0.9803,
+        "balanced_accuracy_ci95": [
+          0.9693,
+          0.9895
+        ],
+        "sensitivity": 0.9832,
+        "sensitivity_ci95": [
+          0.9658,
+          0.9971
+        ],
+        "specificity": 0.9775,
+        "specificity_ci95": [
+          0.9621,
+          0.9895
+        ],
+        "mcc": 0.9589,
+        "mcc_ci95": [
+          0.9375,
+          0.9776
+        ],
+        "very_major_error_rate": 0.0168,
+        "very_major_error_rate_ci95": [
+          0.0029,
+          0.0342
+        ],
+        "major_error_rate": 0.0225,
+        "major_error_rate_ci95": [
+          0.0105,
+          0.0379
+        ],
+        "pr_auc": 0.9854,
+        "pr_auc_ci95": [
+          0.9699,
+          0.9953
+        ],
+        "brier_score": 0.0178,
+        "brier_score_ci95": [
+          0.0101,
+          0.0272
+        ],
+        "ece": 0.0186,
+        "ece_ci95": [
+          0.0109,
+          0.0292
+        ]
+      },
+      "random_forest": {
+        "n": 845,
+        "tp": 353,
+        "fp": 12,
+        "tn": 476,
+        "fn": 4,
+        "ci_method": "cluster_bootstrap_1000",
+        "balanced_accuracy": 0.9821,
+        "balanced_accuracy_ci95": [
+          0.9715,
+          0.9908
+        ],
+        "sensitivity": 0.9888,
+        "sensitivity_ci95": [
+          0.9732,
+          1.0
+        ],
+        "specificity": 0.9754,
+        "specificity_ci95": [
+          0.9595,
+          0.9877
+        ],
+        "mcc": 0.9615,
+        "mcc_ci95": [
+          0.9396,
+          0.9799
+        ],
+        "very_major_error_rate": 0.0112,
+        "very_major_error_rate_ci95": [
+          0.0,
+          0.0268
+        ],
+        "major_error_rate": 0.0246,
+        "major_error_rate_ci95": [
+          0.0123,
+          0.0405
+        ],
+        "pr_auc": 0.9761,
+        "pr_auc_ci95": [
+          0.9568,
+          0.9914
+        ],
+        "brier_score": 0.0175,
+        "brier_score_ci95": [
+          0.0094,
+          0.027
+        ],
+        "ece": 0.0145,
+        "ece_ci95": [
+          0.0066,
+          0.0242
+        ]
+      },
+      "comparison_b_marker_vs_ast_counts": {
+        "concordant_no_marker_S": 478,
+        "concordant_marker_R": 344,
+        "no_marker_pheno_R": 13,
+        "marker_detected_pheno_S": 10
+      },
+      "comparison_c_lr_vs_marker_counts": {
+        "agree_S": 482,
+        "agree_R": 351,
+        "model_R_marker_absent": 11,
+        "model_S_marker_present": 1
+      },
+      "comparison_c_rf_vs_marker_counts": {
+        "agree_S": 480,
+        "agree_R": 352,
+        "model_R_marker_absent": 13
+      }
+    },
+    "unknown_lineage_audit": {
+      "rule_baseline": {
+        "n": 5853,
+        "tp": 1983,
+        "fp": 55,
+        "tn": 3725,
+        "fn": 90,
+        "ci_method": "isolate_bootstrap_1000",
+        "balanced_accuracy": 0.971,
+        "balanced_accuracy_ci95": [
+          0.9659,
+          0.9758
+        ],
+        "sensitivity": 0.9566,
+        "sensitivity_ci95": [
+          0.9471,
+          0.9655
+        ],
+        "specificity": 0.9854,
+        "specificity_ci95": [
+          0.9815,
+          0.9893
+        ],
+        "mcc": 0.9457,
+        "mcc_ci95": [
+          0.9366,
+          0.9542
+        ],
+        "very_major_error_rate": 0.0434,
+        "very_major_error_rate_ci95": [
+          0.0345,
+          0.0529
+        ],
+        "major_error_rate": 0.0146,
+        "major_error_rate_ci95": [
+          0.0107,
+          0.0185
+        ]
+      },
+      "logistic_regression": {
+        "n": 5853,
+        "tp": 2005,
+        "fp": 64,
+        "tn": 3716,
+        "fn": 68,
+        "ci_method": "isolate_bootstrap_1000",
+        "balanced_accuracy": 0.9751,
+        "balanced_accuracy_ci95": [
+          0.9707,
+          0.9793
+        ],
+        "sensitivity": 0.9672,
+        "sensitivity_ci95": [
+          0.9591,
+          0.9747
+        ],
+        "specificity": 0.9831,
+        "specificity_ci95": [
+          0.9784,
+          0.9872
+        ],
+        "mcc": 0.9507,
+        "mcc_ci95": [
+          0.9416,
+          0.9587
+        ],
+        "very_major_error_rate": 0.0328,
+        "very_major_error_rate_ci95": [
+          0.0253,
+          0.0409
+        ],
+        "major_error_rate": 0.0169,
+        "major_error_rate_ci95": [
+          0.0128,
+          0.0216
+        ],
+        "pr_auc": 0.9693,
+        "pr_auc_ci95": [
+          0.9606,
+          0.977
+        ],
+        "brier_score": 0.0213,
+        "brier_score_ci95": [
+          0.0181,
+          0.0247
+        ],
+        "ece": 0.0081,
+        "ece_ci95": [
+          0.0051,
+          0.0119
+        ]
+      },
+      "random_forest": {
+        "n": 5853,
+        "tp": 2014,
+        "fp": 66,
+        "tn": 3714,
+        "fn": 59,
+        "ci_method": "isolate_bootstrap_1000",
+        "balanced_accuracy": 0.977,
+        "balanced_accuracy_ci95": [
+          0.9729,
+          0.981
+        ],
+        "sensitivity": 0.9715,
+        "sensitivity_ci95": [
+          0.9637,
+          0.9783
+        ],
+        "specificity": 0.9825,
+        "specificity_ci95": [
+          0.9782,
+          0.9868
+        ],
+        "mcc": 0.9534,
+        "mcc_ci95": [
+          0.9453,
+          0.961
+        ],
+        "very_major_error_rate": 0.0285,
+        "very_major_error_rate_ci95": [
+          0.0217,
+          0.0363
+        ],
+        "major_error_rate": 0.0175,
+        "major_error_rate_ci95": [
+          0.0132,
+          0.0218
+        ],
+        "pr_auc": 0.9699,
+        "pr_auc_ci95": [
+          0.9628,
+          0.9763
+        ],
+        "brier_score": 0.0202,
+        "brier_score_ci95": [
+          0.0169,
+          0.0236
+        ],
+        "ece": 0.0067,
+        "ece_ci95": [
+          0.0043,
+          0.0103
+        ]
+      },
+      "comparison_b_marker_vs_ast_counts": {
+        "concordant_no_marker_S": 3723,
+        "concordant_marker_R": 1983,
+        "no_marker_pheno_R": 85,
+        "marker_detected_pheno_S": 57,
+        "non_functional_marker_only_pheno_R": 5
+      },
+      "comparison_c_lr_vs_marker_counts": {
+        "agree_S": 3781,
+        "agree_R": 2035,
+        "model_R_marker_absent": 34,
+        "model_S_marker_present": 3
+      },
+      "comparison_c_rf_vs_marker_counts": {
+        "agree_S": 3773,
+        "agree_R": 2038,
+        "model_R_marker_absent": 42
+      }
+    }
+  },
+  "reliability_diagrams": {
+    "val_calibration": {
+      "lr_raw": [
+        {
+          "bin_lower": 0.0,
+          "bin_upper": 0.1,
+          "count": 486,
+          "mean_predicted_prob": 0.0241,
+          "fraction_positive": 0.0206
+        },
+        {
+          "bin_lower": 0.1,
+          "bin_upper": 0.2,
+          "count": 7,
+          "mean_predicted_prob": 0.1521,
+          "fraction_positive": 0.0
+        },
+        {
+          "bin_lower": 0.2,
+          "bin_upper": 0.3,
+          "count": 0,
+          "mean_predicted_prob": null,
+          "fraction_positive": null
+        },
+        {
+          "bin_lower": 0.3,
+          "bin_upper": 0.4,
+          "count": 2,
+          "mean_predicted_prob": 0.3796,
+          "fraction_positive": 0.5
+        },
+        {
+          "bin_lower": 0.4,
+          "bin_upper": 0.5,
+          "count": 0,
+          "mean_predicted_prob": null,
+          "fraction_positive": null
+        },
+        {
+          "bin_lower": 0.5,
+          "bin_upper": 0.6,
+          "count": 0,
+          "mean_predicted_prob": null,
+          "fraction_positive": null
+        },
+        {
+          "bin_lower": 0.6,
+          "bin_upper": 0.7,
+          "count": 3,
+          "mean_predicted_prob": 0.6579,
+          "fraction_positive": 0.6667
+        },
+        {
+          "bin_lower": 0.7,
+          "bin_upper": 0.8,
+          "count": 5,
+          "mean_predicted_prob": 0.7525,
+          "fraction_positive": 1.0
+        },
+        {
+          "bin_lower": 0.8,
+          "bin_upper": 0.9,
+          "count": 13,
+          "mean_predicted_prob": 0.871,
+          "fraction_positive": 1.0
+        },
+        {
+          "bin_lower": 0.9,
+          "bin_upper": 1.0,
+          "count": 331,
+          "mean_predicted_prob": 0.9778,
+          "fraction_positive": 0.9879
+        }
+      ],
+      "lr_calibrated": [
+        {
+          "bin_lower": 0.0,
+          "bin_upper": 0.1,
+          "count": 486,
+          "mean_predicted_prob": 0.0203,
+          "fraction_positive": 0.0206
+        },
+        {
+          "bin_lower": 0.1,
+          "bin_upper": 0.2,
+          "count": 6,
+          "mean_predicted_prob": 0.1581,
+          "fraction_positive": 0.0
+        },
+        {
+          "bin_lower": 0.2,
+          "bin_upper": 0.3,
+          "count": 1,
+          "mean_predicted_prob": 0.2086,
+          "fraction_positive": 0.0
+        },
+        {
+          "bin_lower": 0.3,
+          "bin_upper": 0.4,
+          "count": 0,
+          "mean_predicted_prob": null,
+          "fraction_positive": null
+        },
+        {
+          "bin_lower": 0.4,
+          "bin_upper": 0.5,
+          "count": 2,
+          "mean_predicted_prob": 0.4468,
+          "fraction_positive": 0.5
+        },
+        {
+          "bin_lower": 0.5,
+          "bin_upper": 0.6,
+          "count": 0,
+          "mean_predicted_prob": null,
+          "fraction_positive": null
+        },
+        {
+          "bin_lower": 0.6,
+          "bin_upper": 0.7,
+          "count": 1,
+          "mean_predicted_prob": 0.6968,
+          "fraction_positive": 1.0
+        },
+        {
+          "bin_lower": 0.7,
+          "bin_upper": 0.8,
+          "count": 2,
+          "mean_predicted_prob": 0.7759,
+          "fraction_positive": 0.5
+        },
+        {
+          "bin_lower": 0.8,
+          "bin_upper": 0.9,
+          "count": 6,
+          "mean_predicted_prob": 0.8431,
+          "fraction_positive": 1.0
+        },
+        {
+          "bin_lower": 0.9,
+          "bin_upper": 1.0,
+          "count": 343,
+          "mean_predicted_prob": 0.9879,
+          "fraction_positive": 0.9883
+        }
+      ],
+      "rf_raw": [
+        {
+          "bin_lower": 0.0,
+          "bin_upper": 0.1,
+          "count": 488,
+          "mean_predicted_prob": 0.0264,
+          "fraction_positive": 0.0205
+        },
+        {
+          "bin_lower": 0.1,
+          "bin_upper": 0.2,
+          "count": 4,
+          "mean_predicted_prob": 0.1313,
+          "fraction_positive": 0.0
+        },
+        {
+          "bin_lower": 0.2,
+          "bin_upper": 0.3,
+          "count": 4,
+          "mean_predicted_prob": 0.2598,
+          "fraction_positive": 0.25
+        },
+        {
+          "bin_lower": 0.3,
+          "bin_upper": 0.4,
+          "count": 1,
+          "mean_predicted_prob": 0.357,
+          "fraction_positive": 1.0
+        },
+        {
+          "bin_lower": 0.4,
+          "bin_upper": 0.5,
+          "count": 4,
+          "mean_predicted_prob": 0.4679,
+          "fraction_positive": 1.0
+        },
+        {
+          "bin_lower": 0.5,
+          "bin_upper": 0.6,
+          "count": 0,
+          "mean_predicted_prob": null,
+          "fraction_positive": null
+        },
+        {
+          "bin_lower": 0.6,
+          "bin_upper": 0.7,
+          "count": 1,
+          "mean_predicted_prob": 0.6008,
+          "fraction_positive": 0.0
+        },
+        {
+          "bin_lower": 0.7,
+          "bin_upper": 0.8,
+          "count": 0,
+          "mean_predicted_prob": null,
+          "fraction_positive": null
+        },
+        {
+          "bin_lower": 0.8,
+          "bin_upper": 0.9,
+          "count": 10,
+          "mean_predicted_prob": 0.8905,
+          "fraction_positive": 1.0
+        },
+        {
+          "bin_lower": 0.9,
+          "bin_upper": 1.0,
+          "count": 335,
+          "mean_predicted_prob": 0.9696,
+          "fraction_positive": 0.991
+        }
+      ],
+      "rf_calibrated": [
+        {
+          "bin_lower": 0.0,
+          "bin_upper": 0.1,
+          "count": 495,
+          "mean_predicted_prob": 0.0202,
+          "fraction_positive": 0.0202
+        },
+        {
+          "bin_lower": 0.1,
+          "bin_upper": 0.2,
+          "count": 0,
+          "mean_predicted_prob": null,
+          "fraction_positive": null
+        },
+        {
+          "bin_lower": 0.2,
+          "bin_upper": 0.3,
+          "count": 0,
+          "mean_predicted_prob": null,
+          "fraction_positive": null
+        },
+        {
+          "bin_lower": 0.3,
+          "bin_upper": 0.4,
+          "count": 0,
+          "mean_predicted_prob": null,
+          "fraction_positive": null
+        },
+        {
+          "bin_lower": 0.4,
+          "bin_upper": 0.5,
+          "count": 0,
+          "mean_predicted_prob": null,
+          "fraction_positive": null
+        },
+        {
+          "bin_lower": 0.5,
+          "bin_upper": 0.6,
+          "count": 0,
+          "mean_predicted_prob": null,
+          "fraction_positive": null
+        },
+        {
+          "bin_lower": 0.6,
+          "bin_upper": 0.7,
+          "count": 0,
+          "mean_predicted_prob": null,
+          "fraction_positive": null
+        },
+        {
+          "bin_lower": 0.7,
+          "bin_upper": 0.8,
+          "count": 0,
+          "mean_predicted_prob": null,
+          "fraction_positive": null
+        },
+        {
+          "bin_lower": 0.8,
+          "bin_upper": 0.9,
+          "count": 7,
+          "mean_predicted_prob": 0.8571,
+          "fraction_positive": 0.8571
+        },
+        {
+          "bin_lower": 0.9,
+          "bin_upper": 1.0,
+          "count": 345,
+          "mean_predicted_prob": 0.9912,
+          "fraction_positive": 0.9913
+        }
+      ]
+    },
+    "test_lineage_disjoint": {
+      "lr_raw": [
+        {
+          "bin_lower": 0.0,
+          "bin_upper": 0.1,
+          "count": 473,
+          "mean_predicted_prob": 0.0241,
+          "fraction_positive": 0.0085
+        },
+        {
+          "bin_lower": 0.1,
+          "bin_upper": 0.2,
+          "count": 7,
+          "mean_predicted_prob": 0.1438,
+          "fraction_positive": 0.1429
+        },
+        {
+          "bin_lower": 0.2,
+          "bin_upper": 0.3,
+          "count": 2,
+          "mean_predicted_prob": 0.2483,
+          "fraction_positive": 0.5
+        },
+        {
+          "bin_lower": 0.3,
+          "bin_upper": 0.4,
+          "count": 3,
+          "mean_predicted_prob": 0.3788,
+          "fraction_positive": 0.0
+        },
+        {
+          "bin_lower": 0.4,
+          "bin_upper": 0.5,
+          "count": 2,
+          "mean_predicted_prob": 0.4229,
+          "fraction_positive": 0.5
+        },
+        {
+          "bin_lower": 0.5,
+          "bin_upper": 0.6,
+          "count": 4,
+          "mean_predicted_prob": 0.549,
+          "fraction_positive": 1.0
+        },
+        {
+          "bin_lower": 0.6,
+          "bin_upper": 0.7,
+          "count": 3,
+          "mean_predicted_prob": 0.6601,
+          "fraction_positive": 1.0
+        },
+        {
+          "bin_lower": 0.7,
+          "bin_upper": 0.8,
+          "count": 3,
+          "mean_predicted_prob": 0.7366,
+          "fraction_positive": 1.0
+        },
+        {
+          "bin_lower": 0.8,
+          "bin_upper": 0.9,
+          "count": 16,
+          "mean_predicted_prob": 0.8479,
+          "fraction_positive": 0.8125
+        },
+        {
+          "bin_lower": 0.9,
+          "bin_upper": 1.0,
+          "count": 332,
+          "mean_predicted_prob": 0.9773,
+          "fraction_positive": 0.9849
+        }
+      ],
+      "lr_calibrated": [
+        {
+          "bin_lower": 0.0,
+          "bin_upper": 0.1,
+          "count": 473,
+          "mean_predicted_prob": 0.0202,
+          "fraction_positive": 0.0085
+        },
+        {
+          "bin_lower": 0.1,
+          "bin_upper": 0.2,
+          "count": 6,
+          "mean_predicted_prob": 0.1474,
+          "fraction_positive": 0.1667
+        },
+        {
+          "bin_lower": 0.2,
+          "bin_upper": 0.3,
+          "count": 2,
+          "mean_predicted_prob": 0.2133,
+          "fraction_positive": 0.0
+        },
+        {
+          "bin_lower": 0.3,
+          "bin_upper": 0.4,
+          "count": 1,
+          "mean_predicted_prob": 0.3448,
+          "fraction_positive": 1.0
+        },
+        {
+          "bin_lower": 0.4,
+          "bin_upper": 0.5,
+          "count": 4,
+          "mean_predicted_prob": 0.4558,
+          "fraction_positive": 0.25
+        },
+        {
+          "bin_lower": 0.5,
+          "bin_upper": 0.6,
+          "count": 1,
+          "mean_predicted_prob": 0.5111,
+          "fraction_positive": 0.0
+        },
+        {
+          "bin_lower": 0.6,
+          "bin_upper": 0.7,
+          "count": 4,
+          "mean_predicted_prob": 0.64,
+          "fraction_positive": 1.0
+        },
+        {
+          "bin_lower": 0.7,
+          "bin_upper": 0.8,
+          "count": 3,
+          "mean_predicted_prob": 0.7523,
+          "fraction_positive": 1.0
+        },
+        {
+          "bin_lower": 0.8,
+          "bin_upper": 0.9,
+          "count": 10,
+          "mean_predicted_prob": 0.8648,
+          "fraction_positive": 1.0
+        },
+        {
+          "bin_lower": 0.9,
+          "bin_upper": 1.0,
+          "count": 341,
+          "mean_predicted_prob": 0.9884,
+          "fraction_positive": 0.9765
+        }
+      ],
+      "rf_raw": [
+        {
+          "bin_lower": 0.0,
+          "bin_upper": 0.1,
+          "count": 472,
+          "mean_predicted_prob": 0.0237,
+          "fraction_positive": 0.0085
+        },
+        {
+          "bin_lower": 0.1,
+          "bin_upper": 0.2,
+          "count": 7,
+          "mean_predicted_prob": 0.1159,
+          "fraction_positive": 0.0
+        },
+        {
+          "bin_lower": 0.2,
+          "bin_upper": 0.3,
+          "count": 1,
+          "mean_predicted_prob": 0.2521,
+          "fraction_positive": 0.0
+        },
+        {
+          "bin_lower": 0.3,
+          "bin_upper": 0.4,
+          "count": 6,
+          "mean_predicted_prob": 0.381,
+          "fraction_positive": 0.8333
+        },
+        {
+          "bin_lower": 0.4,
+          "bin_upper": 0.5,
+          "count": 4,
+          "mean_predicted_prob": 0.4522,
+          "fraction_positive": 0.75
+        },
+        {
+          "bin_lower": 0.5,
+          "bin_upper": 0.6,
+          "count": 1,
+          "mean_predicted_prob": 0.583,
+          "fraction_positive": 0.0
+        },
+        {
+          "bin_lower": 0.6,
+          "bin_upper": 0.7,
+          "count": 3,
+          "mean_predicted_prob": 0.6314,
+          "fraction_positive": 0.3333
+        },
+        {
+          "bin_lower": 0.7,
+          "bin_upper": 0.8,
+          "count": 2,
+          "mean_predicted_prob": 0.7376,
+          "fraction_positive": 0.5
+        },
+        {
+          "bin_lower": 0.8,
+          "bin_upper": 0.9,
+          "count": 3,
+          "mean_predicted_prob": 0.8378,
+          "fraction_positive": 1.0
+        },
+        {
+          "bin_lower": 0.9,
+          "bin_upper": 1.0,
+          "count": 346,
+          "mean_predicted_prob": 0.9691,
+          "fraction_positive": 0.9827
+        }
+      ],
+      "rf_calibrated": [
+        {
+          "bin_lower": 0.0,
+          "bin_upper": 0.1,
+          "count": 480,
+          "mean_predicted_prob": 0.019,
+          "fraction_positive": 0.0083
+        },
+        {
+          "bin_lower": 0.1,
+          "bin_upper": 0.2,
+          "count": 0,
+          "mean_predicted_prob": null,
+          "fraction_positive": null
+        },
+        {
+          "bin_lower": 0.2,
+          "bin_upper": 0.3,
+          "count": 0,
+          "mean_predicted_prob": null,
+          "fraction_positive": null
+        },
+        {
+          "bin_lower": 0.3,
+          "bin_upper": 0.4,
+          "count": 0,
+          "mean_predicted_prob": null,
+          "fraction_positive": null
+        },
+        {
+          "bin_lower": 0.4,
+          "bin_upper": 0.5,
+          "count": 0,
+          "mean_predicted_prob": null,
+          "fraction_positive": null
+        },
+        {
+          "bin_lower": 0.5,
+          "bin_upper": 0.6,
+          "count": 0,
+          "mean_predicted_prob": null,
+          "fraction_positive": null
+        },
+        {
+          "bin_lower": 0.6,
+          "bin_upper": 0.7,
+          "count": 0,
+          "mean_predicted_prob": null,
+          "fraction_positive": null
+        },
+        {
+          "bin_lower": 0.7,
+          "bin_upper": 0.8,
+          "count": 0,
+          "mean_predicted_prob": null,
+          "fraction_positive": null
+        },
+        {
+          "bin_lower": 0.8,
+          "bin_upper": 0.9,
+          "count": 14,
+          "mean_predicted_prob": 0.8603,
+          "fraction_positive": 0.6429
+        },
+        {
+          "bin_lower": 0.9,
+          "bin_upper": 1.0,
+          "count": 351,
+          "mean_predicted_prob": 0.9916,
+          "fraction_positive": 0.9801
+        }
+      ]
+    },
+    "unknown_lineage_audit": {
+      "lr_raw": [
+        {
+          "bin_lower": 0.0,
+          "bin_upper": 0.1,
+          "count": 3712,
+          "mean_predicted_prob": 0.0242,
+          "fraction_positive": 0.0156
+        },
+        {
+          "bin_lower": 0.1,
+          "bin_upper": 0.2,
+          "count": 51,
+          "mean_predicted_prob": 0.1318,
+          "fraction_positive": 0.098
+        },
+        {
+          "bin_lower": 0.2,
+          "bin_upper": 0.3,
+          "count": 16,
+          "mean_predicted_prob": 0.2348,
+          "fraction_positive": 0.25
+        },
+        {
+          "bin_lower": 0.3,
+          "bin_upper": 0.4,
+          "count": 8,
+          "mean_predicted_prob": 0.3509,
+          "fraction_positive": 0.25
+        },
+        {
+          "bin_lower": 0.4,
+          "bin_upper": 0.5,
+          "count": 19,
+          "mean_predicted_prob": 0.4503,
+          "fraction_positive": 0.7368
+        },
+        {
+          "bin_lower": 0.5,
+          "bin_upper": 0.6,
+          "count": 12,
+          "mean_predicted_prob": 0.5397,
+          "fraction_positive": 0.8333
+        },
+        {
+          "bin_lower": 0.6,
+          "bin_upper": 0.7,
+          "count": 8,
+          "mean_predicted_prob": 0.667,
+          "fraction_positive": 0.875
+        },
+        {
+          "bin_lower": 0.7,
+          "bin_upper": 0.8,
+          "count": 34,
+          "mean_predicted_prob": 0.7526,
+          "fraction_positive": 0.6471
+        },
+        {
+          "bin_lower": 0.8,
+          "bin_upper": 0.9,
+          "count": 78,
+          "mean_predicted_prob": 0.867,
+          "fraction_positive": 0.9744
+        },
+        {
+          "bin_lower": 0.9,
+          "bin_upper": 1.0,
+          "count": 1915,
+          "mean_predicted_prob": 0.9742,
+          "fraction_positive": 0.9791
+        }
+      ],
+      "lr_calibrated": [
+        {
+          "bin_lower": 0.0,
+          "bin_upper": 0.1,
+          "count": 3707,
+          "mean_predicted_prob": 0.0203,
+          "fraction_positive": 0.0156
+        },
+        {
+          "bin_lower": 0.1,
+          "bin_upper": 0.2,
+          "count": 51,
+          "mean_predicted_prob": 0.1292,
+          "fraction_positive": 0.0784
+        },
+        {
+          "bin_lower": 0.2,
+          "bin_upper": 0.3,
+          "count": 17,
+          "mean_predicted_prob": 0.2407,
+          "fraction_positive": 0.2941
+        },
+        {
+          "bin_lower": 0.3,
+          "bin_upper": 0.4,
+          "count": 7,
+          "mean_predicted_prob": 0.3403,
+          "fraction_positive": 0.1429
+        },
+        {
+          "bin_lower": 0.4,
+          "bin_upper": 0.5,
+          "count": 9,
+          "mean_predicted_prob": 0.4603,
+          "fraction_positive": 0.5556
+        },
+        {
+          "bin_lower": 0.5,
+          "bin_upper": 0.6,
+          "count": 16,
+          "mean_predicted_prob": 0.5447,
+          "fraction_positive": 0.625
+        },
+        {
+          "bin_lower": 0.6,
+          "bin_upper": 0.7,
+          "count": 12,
+          "mean_predicted_prob": 0.6385,
+          "fraction_positive": 0.9167
+        },
+        {
+          "bin_lower": 0.7,
+          "bin_upper": 0.8,
+          "count": 8,
+          "mean_predicted_prob": 0.7705,
+          "fraction_positive": 0.75
+        },
+        {
+          "bin_lower": 0.8,
+          "bin_upper": 0.9,
+          "count": 42,
+          "mean_predicted_prob": 0.8481,
+          "fraction_positive": 0.7381
+        },
+        {
+          "bin_lower": 0.9,
+          "bin_upper": 1.0,
+          "count": 1984,
+          "mean_predicted_prob": 0.9863,
+          "fraction_positive": 0.9788
+        }
+      ],
+      "rf_raw": [
+        {
+          "bin_lower": 0.0,
+          "bin_upper": 0.1,
+          "count": 3723,
+          "mean_predicted_prob": 0.025,
+          "fraction_positive": 0.0145
+        },
+        {
+          "bin_lower": 0.1,
+          "bin_upper": 0.2,
+          "count": 40,
+          "mean_predicted_prob": 0.1377,
+          "fraction_positive": 0.025
+        },
+        {
+          "bin_lower": 0.2,
+          "bin_upper": 0.3,
+          "count": 12,
+          "mean_predicted_prob": 0.2461,
+          "fraction_positive": 0.3333
+        },
+        {
+          "bin_lower": 0.3,
+          "bin_upper": 0.4,
+          "count": 17,
+          "mean_predicted_prob": 0.3613,
+          "fraction_positive": 0.5882
+        },
+        {
+          "bin_lower": 0.4,
+          "bin_upper": 0.5,
+          "count": 17,
+          "mean_predicted_prob": 0.4369,
+          "fraction_positive": 0.9412
+        },
+        {
+          "bin_lower": 0.5,
+          "bin_upper": 0.6,
+          "count": 10,
+          "mean_predicted_prob": 0.5588,
+          "fraction_positive": 0.4
+        },
+        {
+          "bin_lower": 0.6,
+          "bin_upper": 0.7,
+          "count": 2,
+          "mean_predicted_prob": 0.6285,
+          "fraction_positive": 1.0
+        },
+        {
+          "bin_lower": 0.7,
+          "bin_upper": 0.8,
+          "count": 22,
+          "mean_predicted_prob": 0.7331,
+          "fraction_positive": 0.8182
+        },
+        {
+          "bin_lower": 0.8,
+          "bin_upper": 0.9,
+          "count": 34,
+          "mean_predicted_prob": 0.8672,
+          "fraction_positive": 0.7647
+        },
+        {
+          "bin_lower": 0.9,
+          "bin_upper": 1.0,
+          "count": 1976,
+          "mean_predicted_prob": 0.9664,
+          "fraction_positive": 0.9808
+        }
+      ],
+      "rf_calibrated": [
+        {
+          "bin_lower": 0.0,
+          "bin_upper": 0.1,
+          "count": 3773,
+          "mean_predicted_prob": 0.0167,
+          "fraction_positive": 0.0156
+        },
+        {
+          "bin_lower": 0.1,
+          "bin_upper": 0.2,
+          "count": 0,
+          "mean_predicted_prob": null,
+          "fraction_positive": null
+        },
+        {
+          "bin_lower": 0.2,
+          "bin_upper": 0.3,
+          "count": 0,
+          "mean_predicted_prob": null,
+          "fraction_positive": null
+        },
+        {
+          "bin_lower": 0.3,
+          "bin_upper": 0.4,
+          "count": 0,
+          "mean_predicted_prob": null,
+          "fraction_positive": null
+        },
+        {
+          "bin_lower": 0.4,
+          "bin_upper": 0.5,
+          "count": 0,
+          "mean_predicted_prob": null,
+          "fraction_positive": null
+        },
+        {
+          "bin_lower": 0.5,
+          "bin_upper": 0.6,
+          "count": 1,
+          "mean_predicted_prob": 0.5809,
+          "fraction_positive": 0.0
+        },
+        {
+          "bin_lower": 0.6,
+          "bin_upper": 0.7,
+          "count": 1,
+          "mean_predicted_prob": 0.6379,
+          "fraction_positive": 0.0
+        },
+        {
+          "bin_lower": 0.7,
+          "bin_upper": 0.8,
+          "count": 0,
+          "mean_predicted_prob": null,
+          "fraction_positive": null
+        },
+        {
+          "bin_lower": 0.8,
+          "bin_upper": 0.9,
+          "count": 46,
+          "mean_predicted_prob": 0.8577,
+          "fraction_positive": 0.6957
+        },
+        {
+          "bin_lower": 0.9,
+          "bin_upper": 1.0,
+          "count": 2032,
+          "mean_predicted_prob": 0.9884,
+          "fraction_positive": 0.9754
+        }
+      ]
+    }
+  },
+  "audit_validation": {
+    "val_calibration": {
+      "logistic_regression": {
+        "flag_prob_uncertain": {
+          "n_flagged": 2,
+          "errors_flagged": 0,
+          "error_rate_flagged": 0.0,
+          "n_unflagged": 845,
+          "errors_unflagged": 15,
+          "error_rate_unflagged": 0.0178,
+          "fisher_one_sided_p": 1.0
+        },
+        "flag_ood_genomic": {
+          "n_flagged": 11,
+          "errors_flagged": 1,
+          "error_rate_flagged": 0.0909,
+          "n_unflagged": 836,
+          "errors_unflagged": 14,
+          "error_rate_unflagged": 0.0167,
+          "fisher_one_sided_p": 0.17941
+        },
+        "flag_data_quality": {
+          "n_flagged": 113,
+          "errors_flagged": 2,
+          "error_rate_flagged": 0.0177,
+          "n_unflagged": 734,
+          "errors_unflagged": 13,
+          "error_rate_unflagged": 0.0177,
+          "fisher_one_sided_p": 0.615955
+        },
+        "flag_any_review": {
+          "n_flagged": 120,
+          "errors_flagged": 3,
+          "error_rate_flagged": 0.025,
+          "n_unflagged": 727,
+          "errors_unflagged": 12,
+          "error_rate_unflagged": 0.0165,
+          "fisher_one_sided_p": 0.359291
+        }
+      },
+      "random_forest": {
+        "flag_prob_uncertain": {
+          "n_flagged": 0,
+          "errors_flagged": 0,
+          "error_rate_flagged": 0.0,
+          "n_unflagged": 847,
+          "errors_unflagged": 14,
+          "error_rate_unflagged": 0.0165,
+          "fisher_one_sided_p": 1.0
+        },
+        "flag_ood_genomic": {
+          "n_flagged": 11,
+          "errors_flagged": 1,
+          "error_rate_flagged": 0.0909,
+          "n_unflagged": 836,
+          "errors_unflagged": 13,
+          "error_rate_unflagged": 0.0156,
+          "fisher_one_sided_p": 0.168429
+        },
+        "flag_data_quality": {
+          "n_flagged": 113,
+          "errors_flagged": 2,
+          "error_rate_flagged": 0.0177,
+          "n_unflagged": 734,
+          "errors_unflagged": 12,
+          "error_rate_unflagged": 0.0163,
+          "fisher_one_sided_p": 0.576875
+        },
+        "flag_any_review": {
+          "n_flagged": 118,
+          "errors_flagged": 3,
+          "error_rate_flagged": 0.0254,
+          "n_unflagged": 729,
+          "errors_unflagged": 11,
+          "error_rate_unflagged": 0.0151,
+          "fisher_one_sided_p": 0.307874
+        }
+      }
+    },
+    "test_lineage_disjoint": {
+      "logistic_regression": {
+        "flag_prob_uncertain": {
+          "n_flagged": 6,
+          "errors_flagged": 4,
+          "error_rate_flagged": 0.6667,
+          "n_unflagged": 839,
+          "errors_unflagged": 13,
+          "error_rate_unflagged": 0.0155,
+          "fisher_one_sided_p": 2e-06
+        },
+        "flag_ood_genomic": {
+          "n_flagged": 9,
+          "errors_flagged": 3,
+          "error_rate_flagged": 0.3333,
+          "n_unflagged": 836,
+          "errors_unflagged": 14,
+          "error_rate_unflagged": 0.0167,
+          "fisher_one_sided_p": 0.000529
+        },
+        "flag_data_quality": {
+          "n_flagged": 100,
+          "errors_flagged": 7,
+          "error_rate_flagged": 0.07,
+          "n_unflagged": 745,
+          "errors_unflagged": 10,
+          "error_rate_unflagged": 0.0134,
+          "fisher_one_sided_p": 0.00189
+        },
+        "flag_any_review": {
+          "n_flagged": 112,
+          "errors_flagged": 13,
+          "error_rate_flagged": 0.1161,
+          "n_unflagged": 733,
+          "errors_unflagged": 4,
+          "error_rate_unflagged": 0.0055,
+          "fisher_one_sided_p": 0.0
+        }
+      },
+      "random_forest": {
+        "flag_prob_uncertain": {
+          "n_flagged": 0,
+          "errors_flagged": 0,
+          "error_rate_flagged": 0.0,
+          "n_unflagged": 845,
+          "errors_unflagged": 16,
+          "error_rate_unflagged": 0.0189,
+          "fisher_one_sided_p": 1.0
+        },
+        "flag_ood_genomic": {
+          "n_flagged": 9,
+          "errors_flagged": 2,
+          "error_rate_flagged": 0.2222,
+          "n_unflagged": 836,
+          "errors_unflagged": 14,
+          "error_rate_unflagged": 0.0167,
+          "fisher_one_sided_p": 0.011208
+        },
+        "flag_data_quality": {
+          "n_flagged": 100,
+          "errors_flagged": 6,
+          "error_rate_flagged": 0.06,
+          "n_unflagged": 745,
+          "errors_unflagged": 10,
+          "error_rate_unflagged": 0.0134,
+          "fisher_one_sided_p": 0.007048
+        },
+        "flag_any_review": {
+          "n_flagged": 107,
+          "errors_flagged": 8,
+          "error_rate_flagged": 0.0748,
+          "n_unflagged": 738,
+          "errors_unflagged": 8,
+          "error_rate_unflagged": 0.0108,
+          "fisher_one_sided_p": 0.000277
+        }
+      }
+    },
+    "unknown_lineage_audit": {
+      "logistic_regression": {
+        "flag_prob_uncertain": {
+          "n_flagged": 19,
+          "errors_flagged": 5,
+          "error_rate_flagged": 0.2632,
+          "n_unflagged": 5834,
+          "errors_unflagged": 127,
+          "error_rate_unflagged": 0.0218,
+          "fisher_one_sided_p": 4.9e-05
+        },
+        "flag_ood_genomic": {
+          "n_flagged": 99,
+          "errors_flagged": 7,
+          "error_rate_flagged": 0.0707,
+          "n_unflagged": 5754,
+          "errors_unflagged": 125,
+          "error_rate_unflagged": 0.0217,
+          "fisher_one_sided_p": 0.006737
+        },
+        "flag_data_quality": {
+          "n_flagged": 565,
+          "errors_flagged": 30,
+          "error_rate_flagged": 0.0531,
+          "n_unflagged": 5288,
+          "errors_unflagged": 102,
+          "error_rate_unflagged": 0.0193,
+          "fisher_one_sided_p": 6e-06
+        },
+        "flag_any_review": {
+          "n_flagged": 649,
+          "errors_flagged": 39,
+          "error_rate_flagged": 0.0601,
+          "n_unflagged": 5204,
+          "errors_unflagged": 93,
+          "error_rate_unflagged": 0.0179,
+          "fisher_one_sided_p": 0.0
+        }
+      },
+      "random_forest": {
+        "flag_prob_uncertain": {
+          "n_flagged": 1,
+          "errors_flagged": 1,
+          "error_rate_flagged": 1.0,
+          "n_unflagged": 5852,
+          "errors_unflagged": 124,
+          "error_rate_unflagged": 0.0212,
+          "fisher_one_sided_p": 0.021357
+        },
+        "flag_ood_genomic": {
+          "n_flagged": 99,
+          "errors_flagged": 7,
+          "error_rate_flagged": 0.0707,
+          "n_unflagged": 5754,
+          "errors_unflagged": 118,
+          "error_rate_unflagged": 0.0205,
+          "fisher_one_sided_p": 0.005016
+        },
+        "flag_data_quality": {
+          "n_flagged": 565,
+          "errors_flagged": 25,
+          "error_rate_flagged": 0.0442,
+          "n_unflagged": 5288,
+          "errors_unflagged": 100,
+          "error_rate_unflagged": 0.0189,
+          "fisher_one_sided_p": 0.000297
+        },
+        "flag_any_review": {
+          "n_flagged": 635,
+          "errors_flagged": 33,
+          "error_rate_flagged": 0.052,
+          "n_unflagged": 5218,
+          "errors_unflagged": 92,
+          "error_rate_unflagged": 0.0176,
+          "fisher_one_sided_p": 1e-06
+        }
+      }
+    }
+  }
+}

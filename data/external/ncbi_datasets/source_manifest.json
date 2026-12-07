@@ -1,0 +1,10 @@
+{
+  "source_name": "NCBI Datasets API v2 (genome/dataset_report)",
+  "endpoint": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/dataset_report",
+  "retrieved_at_utc": "2026-12-07T18:31:29.374031+00:00",
+  "queried_accessions": 10162,
+  "returned_reports": 10162,
+  "local_path": "data/external/ncbi_datasets/assembly_quality.parquet",
+  "md5": "3d1dcb753153789c550cfd0965e5ebeb",
+  "sha256": "81e7ea2b625ca79b3b1d4d0d694a773e402ebfc9c8fe605dd55b76f4a88c2e80"
+}

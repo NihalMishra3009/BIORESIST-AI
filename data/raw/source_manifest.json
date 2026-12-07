@@ -1,0 +1,66 @@
+{
+  "source_name": "EMBL-EBI Antimicrobial Resistance (AMR) Portal",
+  "portal_url": "https://www.ebi.ac.uk/amr",
+  "documentation_url": "https://www.ebi.ac.uk/amr/developers/",
+  "release": "2026-07",
+  "release_base_url": "https://ftp.ebi.ac.uk/pub/databases/amr_portal/releases/2026-07",
+  "retrieved_at_utc": "2026-12-07T18:13:36.684210+00:00",
+  "files": {
+    "manifest.yaml": {
+      "url": "https://ftp.ebi.ac.uk/pub/databases/amr_portal/releases/2026-07/manifest.yaml",
+      "local_path": "data/raw/manifest.yaml",
+      "size_bytes": 450,
+      "md5": "4339c8934c200fd5db1eb7e4e5d91c9e",
+      "sha256": "6a58aca533ae07492c5dc80b391f3ff751f15cf96696d9b9e579012d3420e73e"
+    },
+    "md5sums": {
+      "url": "https://ftp.ebi.ac.uk/pub/databases/amr_portal/releases/2026-07/md5sums",
+      "local_path": "data/raw/md5sums",
+      "size_bytes": 387,
+      "md5": "fdb74b2a36629d55d9edf86ca4d6ff88",
+      "sha256": "4716e966e719b2d2c06b99903b66ca059f03ed0b2704dde612902084713231cc"
+    },
+    "phenotype_genotype_merged.parquet": {
+      "url": "https://ftp.ebi.ac.uk/pub/databases/amr_portal/releases/2026-07/phenotype_genotype_merged.parquet",
+      "local_path": "data/raw/phenotype_genotype_merged.parquet",
+      "size_bytes": 4940372,
+      "md5": "1c445ca217a9b8f7369e9a57131f24e7",
+      "sha256": "af07f8f55076d0f3415864f04b69846e354fb84a01a552ecde049af1ebb37abe"
+    },
+    "phenotype.parquet": {
+      "url": "https://ftp.ebi.ac.uk/pub/databases/amr_portal/releases/2026-07/phenotype.parquet",
+      "local_path": "data/raw/phenotype.parquet",
+      "size_bytes": 8666443,
+      "md5": "d2ccca428bf39462f9ba6aefb33ffdf9",
+      "sha256": "ee029e95d11985925ea31efecc18b0c1b7d02c06f01b177d8bf345454cd75d62"
+    },
+    "genotype.parquet": {
+      "url": "https://ftp.ebi.ac.uk/pub/databases/amr_portal/releases/2026-07/genotype.parquet",
+      "local_path": "data/raw/genotype.parquet",
+      "size_bytes": 28428782,
+      "md5": "957b14ed00eaf20b5c48700a601eb283",
+      "sha256": "6d904bcc2915057cacd5fa87aa5fea6ab58019019d31e667f50472c8c41e9f01"
+    }
+  },
+  "checksum_verification": {
+    "phenotype.parquet": {
+      "expected_md5": "d2ccca428bf39462f9ba6aefb33ffdf9",
+      "actual_md5": "d2ccca428bf39462f9ba6aefb33ffdf9",
+      "md5_verified": true
+    },
+    "genotype.parquet": {
+      "expected_md5": "957b14ed00eaf20b5c48700a601eb283",
+      "actual_md5": "957b14ed00eaf20b5c48700a601eb283",
+      "md5_verified": true
+    },
+    "phenotype_genotype_merged.parquet": {
+      "expected_md5": "1c445ca217a9b8f7369e9a57131f24e7",
+      "actual_md5": "1c445ca217a9b8f7369e9a57131f24e7",
+      "md5_verified": true
+    }
+  },
+  "notes": [
+    "Raw files preserved untouched without transformation.",
+    "Note: upstream manifest.yaml lists plural filenames while actual FTP files and md5sums use singular names."
+  ]
+}

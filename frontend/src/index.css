@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+:root {
+  --bg-main: #0b1220;
+  --surface-primary: #111c2e;
+  --surface-elevated: #172438;
+  --accent-teal: #35d6c5;
+  --accent-lime: #b7f34a;
+  --text-primary: #f2f5f7;
+  --text-secondary: #94a3b8;
+  --border-subtle: rgba(148, 163, 184, 0.12);
+}
+
+html,
+body {
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  text-rendering: optimizeLegibility;
+}
+
+.font-mono {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+@keyframes sectionEnter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes barGrow {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.animate-fade-in {
+  animation: sectionEnter 0.28s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-splash-rise {
+  animation: sectionEnter 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-bar {
+  transform-origin: left center;
+  animation: barGrow 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-in,
+  .animate-splash-rise,
+  .animate-bar {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0b1220;
+}
+::-webkit-scrollbar-thumb {
+  background: #23344e;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #334a6d;
+}

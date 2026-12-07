@@ -1,0 +1,1218 @@
+{
+  "run_id": "ecoli_tet_aro0000051_20261207",
+  "generated_at_utc": "2026-12-07T18:42:56.851065+00:00",
+  "organism": "Escherichia coli",
+  "antibiotic_name": "tetracycline",
+  "antibiotic_ontology": "ARO_0000051",
+  "cohort_counts": {
+    "raw_species_antibiotic_rows": 10844,
+    "matched_genotype_units_initial": 10161,
+    "concordant_duplicate_units_deduplicated": 35,
+    "excluded_by_reason": {
+      "missing_assembly_id": 581,
+      "intermediate_excluded_from_binary": 66,
+      "missing_genotype_annotations": 61,
+      "irreconcilable_ast_conflict": 2,
+      "ambiguous_censored_mic": 1
+    },
+    "retained_intermediate_units": 66,
+    "clean_binary_units": 10092,
+    "clean_binary_resistant": 3863,
+    "clean_binary_susceptible": 6229,
+    "clean_binary_pds_clustered_units": 4239,
+    "clean_binary_unique_pds_clusters": 2122
+  },
+  "intermediate_retained_count": 66,
+  "metrics_by_split": {
+    "val_calibration": {
+      "rule_baseline": {
+        "n": 847,
+        "tp": 342,
+        "fp": 4,
+        "tn": 485,
+        "fn": 16,
+        "ci_method": "cluster_bootstrap_1000",
+        "balanced_accuracy": 0.9736,
+        "balanced_accuracy_ci95": [
+          0.9578,
+          0.9862
+        ],
+        "sensitivity": 0.9553,
+        "sensitivity_ci95": [
+          0.9263,
+          0.9794
+        ],
+        "specificity": 0.9918,
+        "specificity_ci95": [
+          0.9795,
+          1.0
+        ],
+        "mcc": 0.9518,
+        "mcc_ci95": [
+          0.9247,
+          0.9745
+        ],
+        "very_major_error_rate": 0.0447,
+        "very_major_error_rate_ci95": [
+          0.0206,
+          0.0737
+        ],
+        "major_error_rate": 0.0082,
+        "major_error_rate_ci95": [
+          0.0,
+          0.0205
+        ]
+      },
+      "logistic_regression": {
+        "n": 847,
+        "tp": 348,
+        "fp": 5,
+        "tn": 484,
+        "fn": 10,
+        "ci_method": "cluster_bootstrap_1000",
+        "balanced_accuracy": 0.9809,
+        "balanced_accuracy_ci95": [
+          0.9713,
+          0.9906
+        ],
+        "sensitivity": 0.9721,
+        "sensitivity_ci95": [
+          0.9565,
+          0.9886
+        ],
+        "specificity": 0.9898,
+        "specificity_ci95": [
+          0.977,
+          0.9983
+        ],
+        "mcc": 0.9637,
+        "mcc_ci95": [
+          0.9439,
+          0.9823
+        ],
+        "very_major_error_rate": 0.0279,
+        "very_major_error_rate_ci95": [
+          0.0114,
+          0.0435
+        ],
+        "major_error_rate": 0.0102,
+        "major_error_rate_ci95": [
+          0.0017,
+          0.023
+        ],
+        "pr_auc": 0.9821,
+        "pr_auc_ci95": [
+          0.965,
+          0.9947
+        ],
+        "brier_score": 0.0179,
+        "brier_score_ci95": [
+          0.0094,
+          0.0266
+        ],
+        "ece": 0.004,
+        "ece_ci95": [
+          0.0044,
+          0.0176
+        ]
+      },
+      "random_forest": {
+        "n": 847,
+        "tp": 348,
+        "fp": 4,
+        "tn": 485,
+        "fn": 10,
+        "ci_method": "cluster_bootstrap_1000",
+        "balanced_accuracy": 0.9819,
+        "balanced_accuracy_ci95": [
+          0.973,
+          0.9916
+        ],
+        "sensitivity": 0.9721,
+        "sensitivity_ci95": [
+          0.9565,
+          0.9886
+        ],
+        "specificity": 0.9918,
+        "specificity_ci95": [
+          0.9795,
+          1.0
+        ],
+        "mcc": 0.9662,
+        "mcc_ci95": [
+          0.9484,
+          0.9838
+        ],
+        "very_major_error_rate": 0.0279,
+        "very_major_error_rate_ci95": [
+          0.0114,
+          0.0435
+        ],
+        "major_error_rate": 0.0082,
+        "major_error_rate_ci95": [
+          0.0,
+          0.0205
+        ],
+        "pr_auc": 0.9845,
+        "pr_auc_ci95": [
+          0.975,
+          0.9932
+        ],
+        "brier_score": 0.016,
+        "brier_score_ci95": [
+          0.0077,
+          0.0245
+        ],
+        "ece": 0.0,
+        "ece_ci95": [
+          0.0016,
+          0.013
+        ]
+      },
+      "comparison_b_marker_vs_ast_counts": {
+        "concordant_no_marker_S": 485,
+        "concordant_marker_R": 342,
+        "no_marker_pheno_R": 16,
+        "marker_detected_pheno_S": 4
+      },
+      "comparison_c_lr_vs_marker_counts": {
+        "agree_S": 494,
+        "agree_R": 346,
+        "model_R_marker_absent": 7
+      },
+      "comparison_c_rf_vs_marker_counts": {
+        "agree_S": 495,
+        "agree_R": 346,
+        "model_R_marker_absent": 6
+      }
+    },
+    "test_lineage_disjoint": {
+      "rule_baseline": {
+        "n": 845,
+        "tp": 344,
+        "fp": 8,
+        "tn": 480,
+        "fn": 13,
+        "ci_method": "cluster_bootstrap_1000",
+        "balanced_accuracy": 0.9736,
+        "balanced_accuracy_ci95": [
+          0.9592,
+          0.9847
+        ],
+        "sensitivity": 0.9636,
+        "sensitivity_ci95": [
+          0.9371,
+          0.9825
+        ],
+        "specificity": 0.9836,
+        "specificity_ci95": [
+          0.9708,
+          0.994
+        ],
+        "mcc": 0.949,
+        "mcc_ci95": [
+          0.9225,
+          0.9698
+        ],
+        "very_major_error_rate": 0.0364,
+        "very_major_error_rate_ci95": [
+          0.0175,
+          0.0629
+        ],
+        "major_error_rate": 0.0164,
+        "major_error_rate_ci95": [
+          0.006,
+          0.0292
+        ]
+      },
+      "logistic_regression": {
+        "n": 845,
+        "tp": 351,
+        "fp": 11,
+        "tn": 477,
+        "fn": 6,
+        "ci_method": "cluster_bootstrap_1000",
+        "balanced_accuracy": 0.9803,
+        "balanced_accuracy_ci95": [
+          0.9693,
+          0.9895
+        ],
+        "sensitivity": 0.9832,
+        "sensitivity_ci95": [
+          0.9658,
+          0.9971
+        ],
+        "specificity": 0.9775,
+        "specificity_ci95": [
+          0.9621,
+          0.9895
+        ],
+        "mcc": 0.9589,
+        "mcc_ci95": [
+          0.9375,
+          0.9776
+        ],
+        "very_major_error_rate": 0.0168,
+        "very_major_error_rate_ci95": [
+          0.0029,
+          0.0342
+        ],
+        "major_error_rate": 0.0225,
+        "major_error_rate_ci95": [
+          0.0105,
+          0.0379
+        ],
+        "pr_auc": 0.9854,
+        "pr_auc_ci95": [
+          0.9699,
+          0.9953
+        ],
+        "brier_score": 0.0178,
+        "brier_score_ci95": [
+          0.0101,
+          0.0272
+        ],
+        "ece": 0.0186,
+        "ece_ci95": [
+          0.0109,
+          0.0292
+        ]
+      },
+      "random_forest": {
+        "n": 845,
+        "tp": 353,
+        "fp": 12,
+        "tn": 476,
+        "fn": 4,
+        "ci_method": "cluster_bootstrap_1000",
+        "balanced_accuracy": 0.9821,
+        "balanced_accuracy_ci95": [
+          0.9715,
+          0.9908
+        ],
+        "sensitivity": 0.9888,
+        "sensitivity_ci95": [
+          0.9732,
+          1.0
+        ],
+        "specificity": 0.9754,
+        "specificity_ci95": [
+          0.9595,
+          0.9877
+        ],
+        "mcc": 0.9615,
+        "mcc_ci95": [
+          0.9396,
+          0.9799
+        ],
+        "very_major_error_rate": 0.0112,
+        "very_major_error_rate_ci95": [
+          0.0,
+          0.0268
+        ],
+        "major_error_rate": 0.0246,
+        "major_error_rate_ci95": [
+          0.0123,
+          0.0405
+        ],
+        "pr_auc": 0.9761,
+        "pr_auc_ci95": [
+          0.9568,
+          0.9914
+        ],
+        "brier_score": 0.0175,
+        "brier_score_ci95": [
+          0.0094,
+          0.027
+        ],
+        "ece": 0.0145,
+        "ece_ci95": [
+          0.0066,
+          0.0242
+        ]
+      },
+      "comparison_b_marker_vs_ast_counts": {
+        "concordant_no_marker_S": 478,
+        "concordant_marker_R": 344,
+        "no_marker_pheno_R": 13,
+        "marker_detected_pheno_S": 10
+      },
+      "comparison_c_lr_vs_marker_counts": {
+        "agree_S": 482,
+        "agree_R": 351,
+        "model_R_marker_absent": 11,
+        "model_S_marker_present": 1
+      },
+      "comparison_c_rf_vs_marker_counts": {
+        "agree_S": 480,
+        "agree_R": 352,
+        "model_R_marker_absent": 13
+      }
+    },
+    "unknown_lineage_audit": {
+      "rule_baseline": {
+        "n": 5853,
+        "tp": 1983,
+        "fp": 55,
+        "tn": 3725,
+        "fn": 90,
+        "ci_method": "isolate_bootstrap_1000",
+        "balanced_accuracy": 0.971,
+        "balanced_accuracy_ci95": [
+          0.9659,
+          0.9758
+        ],
+        "sensitivity": 0.9566,
+        "sensitivity_ci95": [
+          0.9471,
+          0.9655
+        ],
+        "specificity": 0.9854,
+        "specificity_ci95": [
+          0.9815,
+          0.9893
+        ],
+        "mcc": 0.9457,
+        "mcc_ci95": [
+          0.9366,
+          0.9542
+        ],
+        "very_major_error_rate": 0.0434,
+        "very_major_error_rate_ci95": [
+          0.0345,
+          0.0529
+        ],
+        "major_error_rate": 0.0146,
+        "major_error_rate_ci95": [
+          0.0107,
+          0.0185
+        ]
+      },
+      "logistic_regression": {
+        "n": 5853,
+        "tp": 2005,
+        "fp": 64,
+        "tn": 3716,
+        "fn": 68,
+        "ci_method": "isolate_bootstrap_1000",
+        "balanced_accuracy": 0.9751,
+        "balanced_accuracy_ci95": [
+          0.9707,
+          0.9793
+        ],
+        "sensitivity": 0.9672,
+        "sensitivity_ci95": [
+          0.9591,
+          0.9747
+        ],
+        "specificity": 0.9831,
+        "specificity_ci95": [
+          0.9784,
+          0.9872
+        ],
+        "mcc": 0.9507,
+        "mcc_ci95": [
+          0.9416,
+          0.9587
+        ],
+        "very_major_error_rate": 0.0328,
+        "very_major_error_rate_ci95": [
+          0.0253,
+          0.0409
+        ],
+        "major_error_rate": 0.0169,
+        "major_error_rate_ci95": [
+          0.0128,
+          0.0216
+        ],
+        "pr_auc": 0.9693,
+        "pr_auc_ci95": [
+          0.9606,
+          0.977
+        ],
+        "brier_score": 0.0213,
+        "brier_score_ci95": [
+          0.0181,
+          0.0247
+        ],
+        "ece": 0.0081,
+        "ece_ci95": [
+          0.0051,
+          0.0119
+        ]
+      },
+      "random_forest": {
+        "n": 5853,
+        "tp": 2014,
+        "fp": 66,
+        "tn": 3714,
+        "fn": 59,
+        "ci_method": "isolate_bootstrap_1000",
+        "balanced_accuracy": 0.977,
+        "balanced_accuracy_ci95": [
+          0.9729,
+          0.981
+        ],
+        "sensitivity": 0.9715,
+        "sensitivity_ci95": [
+          0.9637,
+          0.9783
+        ],
+        "specificity": 0.9825,
+        "specificity_ci95": [
+          0.9782,
+          0.9868
+        ],
+        "mcc": 0.9534,
+        "mcc_ci95": [
+          0.9453,
+          0.961
+        ],
+        "very_major_error_rate": 0.0285,
+        "very_major_error_rate_ci95": [
+          0.0217,
+          0.0363
+        ],
+        "major_error_rate": 0.0175,
+        "major_error_rate_ci95": [
+          0.0132,
+          0.0218
+        ],
+        "pr_auc": 0.9699,
+        "pr_auc_ci95": [
+          0.9628,
+          0.9763
+        ],
+        "brier_score": 0.0202,
+        "brier_score_ci95": [
+          0.0169,
+          0.0236
+        ],
+        "ece": 0.0067,
+        "ece_ci95": [
+          0.0043,
+          0.0103
+        ]
+      },
+      "comparison_b_marker_vs_ast_counts": {
+        "concordant_no_marker_S": 3723,
+        "concordant_marker_R": 1983,
+        "no_marker_pheno_R": 85,
+        "marker_detected_pheno_S": 57,
+        "non_functional_marker_only_pheno_R": 5
+      },
+      "comparison_c_lr_vs_marker_counts": {
+        "agree_S": 3781,
+        "agree_R": 2035,
+        "model_R_marker_absent": 34,
+        "model_S_marker_present": 3
+      },
+      "comparison_c_rf_vs_marker_counts": {
+        "agree_S": 3773,
+        "agree_R": 2038,
+        "model_R_marker_absent": 42
+      }
+    }
+  },
+  "audit_validation": {
+    "val_calibration": {
+      "logistic_regression": {
+        "flag_prob_uncertain": {
+          "n_flagged": 2,
+          "errors_flagged": 0,
+          "error_rate_flagged": 0.0,
+          "n_unflagged": 845,
+          "errors_unflagged": 15,
+          "error_rate_unflagged": 0.0178,
+          "fisher_one_sided_p": 1.0
+        },
+        "flag_ood_genomic": {
+          "n_flagged": 11,
+          "errors_flagged": 1,
+          "error_rate_flagged": 0.0909,
+          "n_unflagged": 836,
+          "errors_unflagged": 14,
+          "error_rate_unflagged": 0.0167,
+          "fisher_one_sided_p": 0.17941
+        },
+        "flag_data_quality": {
+          "n_flagged": 113,
+          "errors_flagged": 2,
+          "error_rate_flagged": 0.0177,
+          "n_unflagged": 734,
+          "errors_unflagged": 13,
+          "error_rate_unflagged": 0.0177,
+          "fisher_one_sided_p": 0.615955
+        },
+        "flag_any_review": {
+          "n_flagged": 120,
+          "errors_flagged": 3,
+          "error_rate_flagged": 0.025,
+          "n_unflagged": 727,
+          "errors_unflagged": 12,
+          "error_rate_unflagged": 0.0165,
+          "fisher_one_sided_p": 0.359291
+        }
+      },
+      "random_forest": {
+        "flag_prob_uncertain": {
+          "n_flagged": 0,
+          "errors_flagged": 0,
+          "error_rate_flagged": 0.0,
+          "n_unflagged": 847,
+          "errors_unflagged": 14,
+          "error_rate_unflagged": 0.0165,
+          "fisher_one_sided_p": 1.0
+        },
+        "flag_ood_genomic": {
+          "n_flagged": 11,
+          "errors_flagged": 1,
+          "error_rate_flagged": 0.0909,
+          "n_unflagged": 836,
+          "errors_unflagged": 13,
+          "error_rate_unflagged": 0.0156,
+          "fisher_one_sided_p": 0.168429
+        },
+        "flag_data_quality": {
+          "n_flagged": 113,
+          "errors_flagged": 2,
+          "error_rate_flagged": 0.0177,
+          "n_unflagged": 734,
+          "errors_unflagged": 12,
+          "error_rate_unflagged": 0.0163,
+          "fisher_one_sided_p": 0.576875
+        },
+        "flag_any_review": {
+          "n_flagged": 118,
+          "errors_flagged": 3,
+          "error_rate_flagged": 0.0254,
+          "n_unflagged": 729,
+          "errors_unflagged": 11,
+          "error_rate_unflagged": 0.0151,
+          "fisher_one_sided_p": 0.307874
+        }
+      }
+    },
+    "test_lineage_disjoint": {
+      "logistic_regression": {
+        "flag_prob_uncertain": {
+          "n_flagged": 6,
+          "errors_flagged": 4,
+          "error_rate_flagged": 0.6667,
+          "n_unflagged": 839,
+          "errors_unflagged": 13,
+          "error_rate_unflagged": 0.0155,
+          "fisher_one_sided_p": 2e-06
+        },
+        "flag_ood_genomic": {
+          "n_flagged": 9,
+          "errors_flagged": 3,
+          "error_rate_flagged": 0.3333,
+          "n_unflagged": 836,
+          "errors_unflagged": 14,
+          "error_rate_unflagged": 0.0167,
+          "fisher_one_sided_p": 0.000529
+        },
+        "flag_data_quality": {
+          "n_flagged": 100,
+          "errors_flagged": 7,
+          "error_rate_flagged": 0.07,
+          "n_unflagged": 745,
+          "errors_unflagged": 10,
+          "error_rate_unflagged": 0.0134,
+          "fisher_one_sided_p": 0.00189
+        },
+        "flag_any_review": {
+          "n_flagged": 112,
+          "errors_flagged": 13,
+          "error_rate_flagged": 0.1161,
+          "n_unflagged": 733,
+          "errors_unflagged": 4,
+          "error_rate_unflagged": 0.0055,
+          "fisher_one_sided_p": 0.0
+        }
+      },
+      "random_forest": {
+        "flag_prob_uncertain": {
+          "n_flagged": 0,
+          "errors_flagged": 0,
+          "error_rate_flagged": 0.0,
+          "n_unflagged": 845,
+          "errors_unflagged": 16,
+          "error_rate_unflagged": 0.0189,
+          "fisher_one_sided_p": 1.0
+        },
+        "flag_ood_genomic": {
+          "n_flagged": 9,
+          "errors_flagged": 2,
+          "error_rate_flagged": 0.2222,
+          "n_unflagged": 836,
+          "errors_unflagged": 14,
+          "error_rate_unflagged": 0.0167,
+          "fisher_one_sided_p": 0.011208
+        },
+        "flag_data_quality": {
+          "n_flagged": 100,
+          "errors_flagged": 6,
+          "error_rate_flagged": 0.06,
+          "n_unflagged": 745,
+          "errors_unflagged": 10,
+          "error_rate_unflagged": 0.0134,
+          "fisher_one_sided_p": 0.007048
+        },
+        "flag_any_review": {
+          "n_flagged": 107,
+          "errors_flagged": 8,
+          "error_rate_flagged": 0.0748,
+          "n_unflagged": 738,
+          "errors_unflagged": 8,
+          "error_rate_unflagged": 0.0108,
+          "fisher_one_sided_p": 0.000277
+        }
+      }
+    },
+    "unknown_lineage_audit": {
+      "logistic_regression": {
+        "flag_prob_uncertain": {
+          "n_flagged": 19,
+          "errors_flagged": 5,
+          "error_rate_flagged": 0.2632,
+          "n_unflagged": 5834,
+          "errors_unflagged": 127,
+          "error_rate_unflagged": 0.0218,
+          "fisher_one_sided_p": 4.9e-05
+        },
+        "flag_ood_genomic": {
+          "n_flagged": 99,
+          "errors_flagged": 7,
+          "error_rate_flagged": 0.0707,
+          "n_unflagged": 5754,
+          "errors_unflagged": 125,
+          "error_rate_unflagged": 0.0217,
+          "fisher_one_sided_p": 0.006737
+        },
+        "flag_data_quality": {
+          "n_flagged": 565,
+          "errors_flagged": 30,
+          "error_rate_flagged": 0.0531,
+          "n_unflagged": 5288,
+          "errors_unflagged": 102,
+          "error_rate_unflagged": 0.0193,
+          "fisher_one_sided_p": 6e-06
+        },
+        "flag_any_review": {
+          "n_flagged": 649,
+          "errors_flagged": 39,
+          "error_rate_flagged": 0.0601,
+          "n_unflagged": 5204,
+          "errors_unflagged": 93,
+          "error_rate_unflagged": 0.0179,
+          "fisher_one_sided_p": 0.0
+        }
+      },
+      "random_forest": {
+        "flag_prob_uncertain": {
+          "n_flagged": 1,
+          "errors_flagged": 1,
+          "error_rate_flagged": 1.0,
+          "n_unflagged": 5852,
+          "errors_unflagged": 124,
+          "error_rate_unflagged": 0.0212,
+          "fisher_one_sided_p": 0.021357
+        },
+        "flag_ood_genomic": {
+          "n_flagged": 99,
+          "errors_flagged": 7,
+          "error_rate_flagged": 0.0707,
+          "n_unflagged": 5754,
+          "errors_unflagged": 118,
+          "error_rate_unflagged": 0.0205,
+          "fisher_one_sided_p": 0.005016
+        },
+        "flag_data_quality": {
+          "n_flagged": 565,
+          "errors_flagged": 25,
+          "error_rate_flagged": 0.0442,
+          "n_unflagged": 5288,
+          "errors_unflagged": 100,
+          "error_rate_unflagged": 0.0189,
+          "fisher_one_sided_p": 0.000297
+        },
+        "flag_any_review": {
+          "n_flagged": 635,
+          "errors_flagged": 33,
+          "error_rate_flagged": 0.052,
+          "n_unflagged": 5218,
+          "errors_unflagged": 92,
+          "error_rate_unflagged": 0.0176,
+          "fisher_one_sided_p": 1e-06
+        }
+      }
+    }
+  },
+  "global_shap_top20": [
+    {
+      "feature": "tet_meta__max_tet_coverage",
+      "mean_abs_shap_rf_test": 0.08822,
+      "mean_abs_shap_lr_test": 1.082366
+    },
+    {
+      "feature": "tet_meta__max_tet_identity",
+      "mean_abs_shap_rf_test": 0.119699,
+      "mean_abs_shap_lr_test": 1.031363
+    },
+    {
+      "feature": "tet_meta__n_complete_tet_hits",
+      "mean_abs_shap_rf_test": 0.080189,
+      "mean_abs_shap_lr_test": 0.42662
+    },
+    {
+      "feature": "amr__tet(A)",
+      "mean_abs_shap_rf_test": 0.033692,
+      "mean_abs_shap_lr_test": 0.466031
+    },
+    {
+      "feature": "tet_meta__n_tet_hits",
+      "mean_abs_shap_rf_test": 0.069964,
+      "mean_abs_shap_lr_test": 0.277252
+    },
+    {
+      "feature": "amr__tet(B)",
+      "mean_abs_shap_rf_test": 0.021773,
+      "mean_abs_shap_lr_test": 0.254226
+    },
+    {
+      "feature": "amr__floR",
+      "mean_abs_shap_rf_test": 0.006471,
+      "mean_abs_shap_lr_test": 0.228641
+    },
+    {
+      "feature": "amr__aph(3'')-Ib",
+      "mean_abs_shap_rf_test": 0.013748,
+      "mean_abs_shap_lr_test": 0.18193
+    },
+    {
+      "feature": "amr__aph(6)-Id",
+      "mean_abs_shap_rf_test": 0.011642,
+      "mean_abs_shap_lr_test": 0.165107
+    },
+    {
+      "feature": "amr__blaTEM-1",
+      "mean_abs_shap_rf_test": 0.005044,
+      "mean_abs_shap_lr_test": 0.16128
+    },
+    {
+      "feature": "tet_meta__total_amr_gene_burden",
+      "mean_abs_shap_rf_test": 0.017775,
+      "mean_abs_shap_lr_test": 0.116804
+    },
+    {
+      "feature": "amr__aph(3')-Ia",
+      "mean_abs_shap_rf_test": 0.005973,
+      "mean_abs_shap_lr_test": 0.119121
+    },
+    {
+      "feature": "amr__cyaA_S352T",
+      "mean_abs_shap_rf_test": 0.001364,
+      "mean_abs_shap_lr_test": 0.086268
+    },
+    {
+      "feature": "amr__dfrA14",
+      "mean_abs_shap_rf_test": 0.00053,
+      "mean_abs_shap_lr_test": 0.072976
+    },
+    {
+      "feature": "amr__sul2",
+      "mean_abs_shap_rf_test": 0.006856,
+      "mean_abs_shap_lr_test": 0.048738
+    },
+    {
+      "feature": "amr__mdtM",
+      "mean_abs_shap_rf_test": 0.000301,
+      "mean_abs_shap_lr_test": 0.048227
+    },
+    {
+      "feature": "amr__blaTEM",
+      "mean_abs_shap_rf_test": 0.000545,
+      "mean_abs_shap_lr_test": 0.04355
+    },
+    {
+      "feature": "amr__blaCTX-M-1",
+      "mean_abs_shap_rf_test": 0.000147,
+      "mean_abs_shap_lr_test": 0.037413
+    },
+    {
+      "feature": "amr__aadA5",
+      "mean_abs_shap_rf_test": 0.002213,
+      "mean_abs_shap_lr_test": 0.034786
+    },
+    {
+      "feature": "amr__blaCMY-2",
+      "mean_abs_shap_rf_test": 0.000405,
+      "mean_abs_shap_lr_test": 0.034773
+    }
+  ],
+  "controlled_feature_sensitivity": [
+    {
+      "feature": "amr__tet(A)",
+      "amr_element_symbol": "tet(A)",
+      "cohort_prevalence": 0.224,
+      "mean_delta_lr_0_to_1": 0.0628,
+      "mean_delta_rf_0_to_1": 0.0601,
+      "max_abs_delta_rf": 0.1472
+    },
+    {
+      "feature": "amr__tet(B)",
+      "amr_element_symbol": "tet(B)",
+      "cohort_prevalence": 0.1629,
+      "mean_delta_lr_0_to_1": 0.0407,
+      "mean_delta_rf_0_to_1": 0.0473,
+      "max_abs_delta_rf": 0.1376
+    },
+    {
+      "feature": "amr__floR",
+      "amr_element_symbol": "floR",
+      "cohort_prevalence": 0.0493,
+      "mean_delta_lr_0_to_1": 0.103,
+      "mean_delta_rf_0_to_1": 0.0581,
+      "max_abs_delta_rf": 0.3254
+    },
+    {
+      "feature": "amr__aph(3'')-Ib",
+      "amr_element_symbol": "aph(3'')-Ib",
+      "cohort_prevalence": 0.2218,
+      "mean_delta_lr_0_to_1": 0.0198,
+      "mean_delta_rf_0_to_1": 0.0128,
+      "max_abs_delta_rf": 0.0958
+    },
+    {
+      "feature": "amr__aph(6)-Id",
+      "amr_element_symbol": "aph(6)-Id",
+      "cohort_prevalence": 0.22,
+      "mean_delta_lr_0_to_1": 0.0183,
+      "mean_delta_rf_0_to_1": 0.0135,
+      "max_abs_delta_rf": 0.0995
+    },
+    {
+      "feature": "amr__blaTEM-1",
+      "amr_element_symbol": "blaTEM-1",
+      "cohort_prevalence": 0.2234,
+      "mean_delta_lr_0_to_1": 0.0194,
+      "mean_delta_rf_0_to_1": 0.004,
+      "max_abs_delta_rf": 0.0482
+    },
+    {
+      "feature": "amr__aph(3')-Ia",
+      "amr_element_symbol": "aph(3')-Ia",
+      "cohort_prevalence": 0.0659,
+      "mean_delta_lr_0_to_1": 0.0307,
+      "mean_delta_rf_0_to_1": 0.0261,
+      "max_abs_delta_rf": 0.2196
+    },
+    {
+      "feature": "amr__cyaA_S352T",
+      "amr_element_symbol": "cyaA_S352T",
+      "cohort_prevalence": 0.1604,
+      "mean_delta_lr_0_to_1": -0.0122,
+      "mean_delta_rf_0_to_1": -0.0056,
+      "max_abs_delta_rf": 0.0396
+    },
+    {
+      "feature": "amr__dfrA14",
+      "amr_element_symbol": "dfrA14",
+      "cohort_prevalence": 0.0249,
+      "mean_delta_lr_0_to_1": -0.074,
+      "mean_delta_rf_0_to_1": -0.0095,
+      "max_abs_delta_rf": 0.0474
+    },
+    {
+      "feature": "amr__sul2",
+      "amr_element_symbol": "sul2",
+      "cohort_prevalence": 0.2399,
+      "mean_delta_lr_0_to_1": -0.0048,
+      "mean_delta_rf_0_to_1": 0.0012,
+      "max_abs_delta_rf": 0.0814
+    },
+    {
+      "feature": "amr__mdtM",
+      "amr_element_symbol": "mdtM",
+      "cohort_prevalence": 0.7323,
+      "mean_delta_lr_0_to_1": 0.0059,
+      "mean_delta_rf_0_to_1": 0.0003,
+      "max_abs_delta_rf": 0.0273
+    },
+    {
+      "feature": "amr__blaTEM",
+      "amr_element_symbol": "blaTEM",
+      "cohort_prevalence": 0.0142,
+      "mean_delta_lr_0_to_1": 0.0609,
+      "mean_delta_rf_0_to_1": 0.0125,
+      "max_abs_delta_rf": 0.0856
+    },
+    {
+      "feature": "amr__blaCTX-M-1",
+      "amr_element_symbol": "blaCTX-M-1",
+      "cohort_prevalence": 0.0205,
+      "mean_delta_lr_0_to_1": 0.0222,
+      "mean_delta_rf_0_to_1": 0.0007,
+      "max_abs_delta_rf": 0.0547
+    },
+    {
+      "feature": "amr__aadA5",
+      "amr_element_symbol": "aadA5",
+      "cohort_prevalence": 0.0658,
+      "mean_delta_lr_0_to_1": 0.008,
+      "mean_delta_rf_0_to_1": -0.0001,
+      "max_abs_delta_rf": 0.0586
+    },
+    {
+      "feature": "amr__blaCMY-2",
+      "amr_element_symbol": "blaCMY-2",
+      "cohort_prevalence": 0.0662,
+      "mean_delta_lr_0_to_1": 0.01,
+      "mean_delta_rf_0_to_1": 0.0017,
+      "max_abs_delta_rf": 0.0439
+    }
+  ],
+  "resistance_patterns_ecoli": {
+    "by_region": [
+      {
+        "region": "Americas",
+        "total": 8745,
+        "resistant": 3086,
+        "rule_positive": 3026
+      },
+      {
+        "region": "Unknown",
+        "total": 560,
+        "resistant": 348,
+        "rule_positive": 337
+      },
+      {
+        "region": "Europe",
+        "total": 456,
+        "resistant": 202,
+        "rule_positive": 213
+      },
+      {
+        "region": "Asia",
+        "total": 197,
+        "resistant": 147,
+        "rule_positive": 129
+      },
+      {
+        "region": "Africa",
+        "total": 134,
+        "resistant": 80,
+        "rule_positive": 91
+      }
+    ],
+    "by_year": [
+      {
+        "year": 1999,
+        "total": 1,
+        "resistant": 1
+      },
+      {
+        "year": 2000,
+        "total": 3,
+        "resistant": 1
+      },
+      {
+        "year": 2004,
+        "total": 4,
+        "resistant": 0
+      },
+      {
+        "year": 2005,
+        "total": 3,
+        "resistant": 0
+      },
+      {
+        "year": 2006,
+        "total": 2,
+        "resistant": 0
+      },
+      {
+        "year": 2007,
+        "total": 14,
+        "resistant": 10
+      },
+      {
+        "year": 2008,
+        "total": 64,
+        "resistant": 36
+      },
+      {
+        "year": 2009,
+        "total": 98,
+        "resistant": 51
+      },
+      {
+        "year": 2010,
+        "total": 32,
+        "resistant": 16
+      },
+      {
+        "year": 2011,
+        "total": 40,
+        "resistant": 34
+      },
+      {
+        "year": 2012,
+        "total": 151,
+        "resistant": 88
+      },
+      {
+        "year": 2013,
+        "total": 1060,
+        "resistant": 483
+      },
+      {
+        "year": 2014,
+        "total": 147,
+        "resistant": 98
+      },
+      {
+        "year": 2015,
+        "total": 329,
+        "resistant": 232
+      },
+      {
+        "year": 2016,
+        "total": 272,
+        "resistant": 81
+      },
+      {
+        "year": 2017,
+        "total": 867,
+        "resistant": 371
+      },
+      {
+        "year": 2018,
+        "total": 1256,
+        "resistant": 422
+      },
+      {
+        "year": 2019,
+        "total": 2291,
+        "resistant": 814
+      },
+      {
+        "year": 2020,
+        "total": 2008,
+        "resistant": 444
+      },
+      {
+        "year": 2021,
+        "total": 478,
+        "resistant": 77
+      },
+      {
+        "year": 2022,
+        "total": 148,
+        "resistant": 76
+      },
+      {
+        "year": 2023,
+        "total": 199,
+        "resistant": 135
+      },
+      {
+        "year": 2024,
+        "total": 34,
+        "resistant": 25
+      }
+    ],
+    "by_marker_profile": [
+      {
+        "tet_markers_detected": "NONE",
+        "total": 6281,
+        "resistant": 154
+      },
+      {
+        "tet_markers_detected": "tet(A)",
+        "total": 1986,
+        "resistant": 1952
+      },
+      {
+        "tet_markers_detected": "tet(B)",
+        "total": 1448,
+        "resistant": 1413
+      },
+      {
+        "tet_markers_detected": "tet(A)|tet(B)",
+        "total": 165,
+        "resistant": 161
+      },
+      {
+        "tet_markers_detected": "tet(A)|tet(M)",
+        "total": 90,
+        "resistant": 86
+      },
+      {
+        "tet_markers_detected": "tet(C)",
+        "total": 34,
+        "resistant": 22
+      },
+      {
+        "tet_markers_detected": "tet(D)",
+        "total": 27,
+        "resistant": 26
+      },
+      {
+        "tet_markers_detected": "tet(M)",
+        "total": 16,
+        "resistant": 7
+      },
+      {
+        "tet_markers_detected": "tet(B)|tet(M)",
+        "total": 14,
+        "resistant": 14
+      },
+      {
+        "tet_markers_detected": "tet(A)|tet(B)|tet(M)",
+        "total": 11,
+        "resistant": 11
+      },
+      {
+        "tet_markers_detected": "tet(A)|tet(C)",
+        "total": 5,
+        "resistant": 5
+      },
+      {
+        "tet_markers_detected": "acrB_R620C",
+        "total": 3,
+        "resistant": 0
+      }
+    ],
+    "by_typing_method": [
+      {
+        "method": "broth dilution",
+        "total": 9130,
+        "resistant": 3588
+      },
+      {
+        "method": "Missing",
+        "total": 761,
+        "resistant": 127
+      },
+      {
+        "method": "disk diffusion",
+        "total": 104,
+        "resistant": 79
+      },
+      {
+        "method": "agar dilution",
+        "total": 97,
+        "resistant": 69
+      }
+    ]
+  },
+  "scientific_disclaimers": [
+    "Research and surveillance-support exploration. Not for clinical diagnosis or treatment.",
+    "A detected resistance gene is not proof of phenotypic resistance; an absent gene is not proof of susceptibility.",
+    "SHAP and controlled feature perturbation describe model behavior, not biological causation.",
+    "An Escherichia coli model does not generalize to other bacterial species."
+  ]
+}

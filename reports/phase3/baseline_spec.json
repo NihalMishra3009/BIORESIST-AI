@@ -1,0 +1,14 @@
+{
+  "generated_at_utc": "2026-12-07T18:33:16.449371+00:00",
+  "antibiotic_name": "tetracycline",
+  "antibiotic_ontology": "ARO_0000051",
+  "primary_rule_name": "rule_pred_functional",
+  "primary_rule_definition": "Predict Resistant (1) if >= 1 AMRFinderPlus class=='TETRACYCLINE' marker is detected with reference_sequence_coverage >= 80.0 and amrfinderplus_method not in {'INTERNAL_STOP', 'PARTIALP', 'PARTIAL_CONTIG_ENDP'}; otherwise Susceptible (0).",
+  "sensitivity_rule_name": "rule_pred_any_hit",
+  "sensitivity_rule_definition": "Predict Resistant (1) if >= 1 AMRFinderPlus class=='TETRACYCLINE' hit is present regardless of truncation or stop codon.",
+  "scientific_caveat": "The ML models and this rule-based baseline both consume AMRFinderPlus genotype annotations from EMBL-EBI AMR Portal genotype.parquet. Therefore, this comparator measures whether ML adds predictive value over prespecified marker rules, NOT independent biological validation.",
+  "cohort_rule_counts": {
+    "rule_pred_functional_pos": 3796,
+    "rule_pred_any_hit_pos": 3811
+  }
+}

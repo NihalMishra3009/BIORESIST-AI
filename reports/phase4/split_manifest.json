@@ -1,0 +1,371 @@
+{
+  "generated_at_utc": "2026-12-07T18:35:14.050927+00:00",
+  "random_seed": 42,
+  "grouping_column": "pds_cluster (NCBI Pathogen Detection PDG000000004.6503)",
+  "cv_strategy": "5-fold StratifiedGroupKFold inside Train only",
+  "selected_hyperparameters": {
+    "logistic_regression": {
+      "C": 0.05,
+      "penalty": "l2"
+    },
+    "random_forest": {
+      "n_estimators": 400,
+      "max_depth": 8,
+      "min_samples_leaf": 1
+    }
+  },
+  "cv_records": [
+    {
+      "model": "logistic_regression",
+      "params": {
+        "C": 0.01,
+        "penalty": "l2"
+      },
+      "cv_mean_log_loss": 0.13631,
+      "cv_mean_pr_auc": 0.96539
+    },
+    {
+      "model": "logistic_regression",
+      "params": {
+        "C": 0.05,
+        "penalty": "l2"
+      },
+      "cv_mean_log_loss": 0.13179,
+      "cv_mean_pr_auc": 0.96385
+    },
+    {
+      "model": "logistic_regression",
+      "params": {
+        "C": 0.1,
+        "penalty": "l2"
+      },
+      "cv_mean_log_loss": 0.13694,
+      "cv_mean_pr_auc": 0.9637
+    },
+    {
+      "model": "logistic_regression",
+      "params": {
+        "C": 0.5,
+        "penalty": "l2"
+      },
+      "cv_mean_log_loss": 0.15856,
+      "cv_mean_pr_auc": 0.95871
+    },
+    {
+      "model": "logistic_regression",
+      "params": {
+        "C": 1.0,
+        "penalty": "l2"
+      },
+      "cv_mean_log_loss": 0.17085,
+      "cv_mean_pr_auc": 0.95568
+    },
+    {
+      "model": "logistic_regression",
+      "params": {
+        "C": 5.0,
+        "penalty": "l2"
+      },
+      "cv_mean_log_loss": 0.19945,
+      "cv_mean_pr_auc": 0.94823
+    },
+    {
+      "model": "random_forest",
+      "params": {
+        "n_estimators": 300,
+        "max_depth": 8,
+        "min_samples_leaf": 1
+      },
+      "cv_mean_log_loss": 0.11546,
+      "cv_mean_pr_auc": 0.97174
+    },
+    {
+      "model": "random_forest",
+      "params": {
+        "n_estimators": 300,
+        "max_depth": 8,
+        "min_samples_leaf": 2
+      },
+      "cv_mean_log_loss": 0.11733,
+      "cv_mean_pr_auc": 0.97454
+    },
+    {
+      "model": "random_forest",
+      "params": {
+        "n_estimators": 300,
+        "max_depth": 8,
+        "min_samples_leaf": 5
+      },
+      "cv_mean_log_loss": 0.12371,
+      "cv_mean_pr_auc": 0.97436
+    },
+    {
+      "model": "random_forest",
+      "params": {
+        "n_estimators": 300,
+        "max_depth": 14,
+        "min_samples_leaf": 1
+      },
+      "cv_mean_log_loss": 0.11956,
+      "cv_mean_pr_auc": 0.97345
+    },
+    {
+      "model": "random_forest",
+      "params": {
+        "n_estimators": 300,
+        "max_depth": 14,
+        "min_samples_leaf": 2
+      },
+      "cv_mean_log_loss": 0.11736,
+      "cv_mean_pr_auc": 0.97379
+    },
+    {
+      "model": "random_forest",
+      "params": {
+        "n_estimators": 300,
+        "max_depth": 14,
+        "min_samples_leaf": 5
+      },
+      "cv_mean_log_loss": 0.12134,
+      "cv_mean_pr_auc": 0.96931
+    },
+    {
+      "model": "random_forest",
+      "params": {
+        "n_estimators": 300,
+        "max_depth": null,
+        "min_samples_leaf": 1
+      },
+      "cv_mean_log_loss": 0.27844,
+      "cv_mean_pr_auc": 0.97321
+    },
+    {
+      "model": "random_forest",
+      "params": {
+        "n_estimators": 300,
+        "max_depth": null,
+        "min_samples_leaf": 2
+      },
+      "cv_mean_log_loss": 0.11772,
+      "cv_mean_pr_auc": 0.9737
+    },
+    {
+      "model": "random_forest",
+      "params": {
+        "n_estimators": 300,
+        "max_depth": null,
+        "min_samples_leaf": 5
+      },
+      "cv_mean_log_loss": 0.12129,
+      "cv_mean_pr_auc": 0.97229
+    }
+  ],
+  "splits": {
+    "train": {
+      "n_isolates": 2547,
+      "n_resistant": 1075,
+      "n_susceptible": 1472,
+      "resistant_rate": 0.4221,
+      "n_pds_clusters": 1282,
+      "rule_baseline": {
+        "n": 2547,
+        "tp": 1033,
+        "fp": 27,
+        "tn": 1445,
+        "fn": 42,
+        "balanced_accuracy": 0.9713,
+        "sensitivity": 0.9609,
+        "specificity": 0.9817,
+        "mcc": 0.9444,
+        "very_major_error_rate": 0.0391,
+        "major_error_rate": 0.0183
+      },
+      "logistic_regression_raw_05": {
+        "n": 2547,
+        "tp": 1041,
+        "fp": 22,
+        "tn": 1450,
+        "fn": 34,
+        "balanced_accuracy": 0.9767,
+        "sensitivity": 0.9684,
+        "specificity": 0.9851,
+        "mcc": 0.9549,
+        "very_major_error_rate": 0.0316,
+        "major_error_rate": 0.0149,
+        "pr_auc": 0.9823,
+        "brier_score": 0.0194
+      },
+      "random_forest_raw_05": {
+        "n": 2547,
+        "tp": 1042,
+        "fp": 20,
+        "tn": 1452,
+        "fn": 33,
+        "balanced_accuracy": 0.9779,
+        "sensitivity": 0.9693,
+        "specificity": 0.9864,
+        "mcc": 0.9573,
+        "very_major_error_rate": 0.0307,
+        "major_error_rate": 0.0136,
+        "pr_auc": 0.9937,
+        "brier_score": 0.0168
+      }
+    },
+    "val_calibration": {
+      "n_isolates": 847,
+      "n_resistant": 358,
+      "n_susceptible": 489,
+      "resistant_rate": 0.4227,
+      "n_pds_clusters": 412,
+      "rule_baseline": {
+        "n": 847,
+        "tp": 342,
+        "fp": 4,
+        "tn": 485,
+        "fn": 16,
+        "balanced_accuracy": 0.9736,
+        "sensitivity": 0.9553,
+        "specificity": 0.9918,
+        "mcc": 0.9518,
+        "very_major_error_rate": 0.0447,
+        "major_error_rate": 0.0082
+      },
+      "logistic_regression_raw_05": {
+        "n": 847,
+        "tp": 347,
+        "fp": 5,
+        "tn": 484,
+        "fn": 11,
+        "balanced_accuracy": 0.9795,
+        "sensitivity": 0.9693,
+        "specificity": 0.9898,
+        "mcc": 0.9613,
+        "very_major_error_rate": 0.0307,
+        "major_error_rate": 0.0102,
+        "pr_auc": 0.9821,
+        "brier_score": 0.0183
+      },
+      "random_forest_raw_05": {
+        "n": 847,
+        "tp": 342,
+        "fp": 4,
+        "tn": 485,
+        "fn": 16,
+        "balanced_accuracy": 0.9736,
+        "sensitivity": 0.9553,
+        "specificity": 0.9918,
+        "mcc": 0.9518,
+        "very_major_error_rate": 0.0447,
+        "major_error_rate": 0.0082,
+        "pr_auc": 0.9854,
+        "brier_score": 0.0188
+      }
+    },
+    "test_lineage_disjoint": {
+      "n_isolates": 845,
+      "n_resistant": 357,
+      "n_susceptible": 488,
+      "resistant_rate": 0.4225,
+      "n_pds_clusters": 428,
+      "rule_baseline": {
+        "n": 845,
+        "tp": 344,
+        "fp": 8,
+        "tn": 480,
+        "fn": 13,
+        "balanced_accuracy": 0.9736,
+        "sensitivity": 0.9636,
+        "specificity": 0.9836,
+        "mcc": 0.949,
+        "very_major_error_rate": 0.0364,
+        "major_error_rate": 0.0164
+      },
+      "logistic_regression_raw_05": {
+        "n": 845,
+        "tp": 350,
+        "fp": 8,
+        "tn": 480,
+        "fn": 7,
+        "balanced_accuracy": 0.982,
+        "sensitivity": 0.9804,
+        "specificity": 0.9836,
+        "mcc": 0.9636,
+        "very_major_error_rate": 0.0196,
+        "major_error_rate": 0.0164,
+        "pr_auc": 0.9854,
+        "brier_score": 0.0185
+      },
+      "random_forest_raw_05": {
+        "n": 845,
+        "tp": 345,
+        "fp": 10,
+        "tn": 478,
+        "fn": 12,
+        "balanced_accuracy": 0.9729,
+        "sensitivity": 0.9664,
+        "specificity": 0.9795,
+        "mcc": 0.9466,
+        "very_major_error_rate": 0.0336,
+        "major_error_rate": 0.0205,
+        "pr_auc": 0.9851,
+        "brier_score": 0.0183
+      }
+    },
+    "unknown_lineage_audit": {
+      "n_isolates": 5853,
+      "n_resistant": 2073,
+      "n_susceptible": 3780,
+      "resistant_rate": 0.3542,
+      "n_pds_clusters": 0,
+      "rule_baseline": {
+        "n": 5853,
+        "tp": 1983,
+        "fp": 55,
+        "tn": 3725,
+        "fn": 90,
+        "balanced_accuracy": 0.971,
+        "sensitivity": 0.9566,
+        "specificity": 0.9854,
+        "mcc": 0.9457,
+        "very_major_error_rate": 0.0434,
+        "major_error_rate": 0.0146
+      },
+      "logistic_regression_raw_05": {
+        "n": 5853,
+        "tp": 1990,
+        "fp": 57,
+        "tn": 3723,
+        "fn": 83,
+        "balanced_accuracy": 0.9724,
+        "sensitivity": 0.96,
+        "specificity": 0.9849,
+        "mcc": 0.9476,
+        "very_major_error_rate": 0.04,
+        "major_error_rate": 0.0151,
+        "pr_auc": 0.9693,
+        "brier_score": 0.0216
+      },
+      "random_forest_raw_05": {
+        "n": 5853,
+        "tp": 1988,
+        "fp": 56,
+        "tn": 3724,
+        "fn": 85,
+        "balanced_accuracy": 0.9721,
+        "sensitivity": 0.959,
+        "specificity": 0.9852,
+        "mcc": 0.9472,
+        "very_major_error_rate": 0.041,
+        "major_error_rate": 0.0148,
+        "pr_auc": 0.9749,
+        "brier_score": 0.0203
+      }
+    }
+  },
+  "leakage_checks": {
+    "zero_cluster_overlap_train_val_test": true,
+    "zero_biosample_overlap_train_val_test": true,
+    "test_untouched_during_cv_and_fitting": true,
+    "unclustered_isolates_isolated_from_lineage_disjoint_test": true
+  }
+}
